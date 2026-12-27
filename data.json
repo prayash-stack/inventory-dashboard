@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updatedAt": "2026-12-26T03:27:15.764Z",
-    "periodDays": 269,
+    "updatedAt": "2026-12-27T03:27:15.323Z",
+    "periodDays": 270,
     "startDate": "2026-03-31",
-    "endDate": "2026-12-26",
+    "endDate": "2026-12-27",
     "totalSkus": 570,
-    "totalUnitsOut": 803688,
-    "criticalCount": 211,
-    "warningCount": 29,
+    "totalUnitsOut": 805346,
+    "criticalCount": 210,
+    "warningCount": 30,
     "windows": [
       7,
       30,
@@ -105,7 +105,7 @@
       },
       {
         "start": "2026-09-01",
-        "totalOut": 115799
+        "totalOut": 115821
       },
       {
         "start": "2026-09-08",
@@ -145,7 +145,7 @@
       },
       {
         "start": "2026-11-10",
-        "totalOut": 13469
+        "totalOut": 13459
       },
       {
         "start": "2026-11-17",
@@ -169,7 +169,7 @@
       },
       {
         "start": "2026-12-22",
-        "totalOut": 8940
+        "totalOut": 11236
       }
     ],
     "months": [
@@ -289,7 +289,7 @@
       },
       {
         "month": "2026-09",
-        "totalOut": 193096,
+        "totalOut": 193118,
         "isHistory": false
       },
       {
@@ -299,12 +299,12 @@
       },
       {
         "month": "2026-11",
-        "totalOut": 72606,
+        "totalOut": 72596,
         "isHistory": false
       },
       {
         "month": "2026-12",
-        "totalOut": 65176,
+        "totalOut": 67472,
         "isHistory": false
       }
     ],
@@ -325,10 +325,10 @@
       "totalIn": 54200,
       "totalOut": 53599,
       "currentStock": 601,
-      "dailyRate": 199.3,
-      "monthlyRate": 5978,
+      "dailyRate": 198.5,
+      "monthlyRate": 5955,
       "daysLeft": 3,
-      "reorderQty": 8966,
+      "reorderQty": 8933,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -338,18 +338,18 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 3800,
-          "dailyRate": 126.7,
-          "monthlyRate": 3800,
+          "totalOut": 3500,
+          "dailyRate": 116.7,
+          "monthlyRate": 3500,
           "daysLeft": 5,
-          "reorderQty": 5700
+          "reorderQty": 5250
         },
         "90": {
-          "totalOut": 17099,
-          "dailyRate": 190,
-          "monthlyRate": 5700,
+          "totalOut": 16599,
+          "dailyRate": 184.4,
+          "monthlyRate": 5533,
           "daysLeft": 3,
-          "reorderQty": 8550
+          "reorderQty": 8300
         }
       },
       "trend": [
@@ -431,10 +431,10 @@
       "totalIn": 55100,
       "totalOut": 49000,
       "currentStock": 6100,
-      "dailyRate": 182.2,
-      "monthlyRate": 5465,
-      "daysLeft": 33,
-      "reorderQty": 8197,
+      "dailyRate": 181.5,
+      "monthlyRate": 5444,
+      "daysLeft": 34,
+      "reorderQty": 8167,
       "periods": {
         "7": {
           "totalOut": 1600,
@@ -444,11 +444,11 @@
           "reorderQty": 10286
         },
         "30": {
-          "totalOut": 3400,
-          "dailyRate": 113.3,
-          "monthlyRate": 3400,
-          "daysLeft": 54,
-          "reorderQty": 5100
+          "totalOut": 3100,
+          "dailyRate": 103.3,
+          "monthlyRate": 3100,
+          "daysLeft": 59,
+          "reorderQty": 4650
         },
         "90": {
           "totalOut": 16100,
@@ -537,10 +537,10 @@
       "totalIn": 30696,
       "totalOut": 27096,
       "currentStock": 3600,
-      "dailyRate": 100.7,
-      "monthlyRate": 3022,
+      "dailyRate": 100.4,
+      "monthlyRate": 3011,
       "daysLeft": 36,
-      "reorderQty": 4533,
+      "reorderQty": 4516,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -550,11 +550,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 2352,
-          "dailyRate": 78.4,
-          "monthlyRate": 2352,
-          "daysLeft": 46,
-          "reorderQty": 3528
+          "totalOut": 1824,
+          "dailyRate": 60.8,
+          "monthlyRate": 1824,
+          "daysLeft": 59,
+          "reorderQty": 2736
         },
         "90": {
           "totalOut": 10068,
@@ -643,10 +643,10 @@
       "totalIn": 23700,
       "totalOut": 22000,
       "currentStock": 1700,
-      "dailyRate": 81.8,
-      "monthlyRate": 2454,
+      "dailyRate": 81.5,
+      "monthlyRate": 2444,
       "daysLeft": 21,
-      "reorderQty": 3680,
+      "reorderQty": 3667,
       "periods": {
         "7": {
           "totalOut": 200,
@@ -656,18 +656,18 @@
           "reorderQty": 1286
         },
         "30": {
-          "totalOut": 1200,
-          "dailyRate": 40,
-          "monthlyRate": 1200,
-          "daysLeft": 43,
-          "reorderQty": 1800
+          "totalOut": 1000,
+          "dailyRate": 33.3,
+          "monthlyRate": 1000,
+          "daysLeft": 51,
+          "reorderQty": 1500
         },
         "90": {
-          "totalOut": 5100,
-          "dailyRate": 56.7,
-          "monthlyRate": 1700,
-          "daysLeft": 30,
-          "reorderQty": 2550
+          "totalOut": 4700,
+          "dailyRate": 52.2,
+          "monthlyRate": 1567,
+          "daysLeft": 33,
+          "reorderQty": 2350
         }
       },
       "trend": [
@@ -749,10 +749,10 @@
       "totalIn": 23676,
       "totalOut": 20664,
       "currentStock": 3012,
-      "dailyRate": 76.8,
-      "monthlyRate": 2305,
+      "dailyRate": 76.5,
+      "monthlyRate": 2296,
       "daysLeft": 39,
-      "reorderQty": 3457,
+      "reorderQty": 3444,
       "periods": {
         "7": {
           "totalOut": 96,
@@ -855,10 +855,10 @@
       "totalIn": 20756,
       "totalOut": 18356,
       "currentStock": 2400,
-      "dailyRate": 68.2,
-      "monthlyRate": 2047,
+      "dailyRate": 68,
+      "monthlyRate": 2040,
       "daysLeft": 35,
-      "reorderQty": 3071,
+      "reorderQty": 3059,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -961,10 +961,10 @@
       "totalIn": 15300,
       "totalOut": 15200,
       "currentStock": 100,
-      "dailyRate": 56.5,
-      "monthlyRate": 1695,
+      "dailyRate": 56.3,
+      "monthlyRate": 1689,
       "daysLeft": 2,
-      "reorderQty": 2543,
+      "reorderQty": 2533,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -974,18 +974,18 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 500,
-          "dailyRate": 16.7,
-          "monthlyRate": 500,
-          "daysLeft": 6,
-          "reorderQty": 750
+          "totalOut": 400,
+          "dailyRate": 13.3,
+          "monthlyRate": 400,
+          "daysLeft": 8,
+          "reorderQty": 600
         },
         "90": {
-          "totalOut": 3200,
-          "dailyRate": 35.6,
-          "monthlyRate": 1067,
+          "totalOut": 3100,
+          "dailyRate": 34.4,
+          "monthlyRate": 1033,
           "daysLeft": 3,
-          "reorderQty": 1600
+          "reorderQty": 1550
         }
       },
       "trend": [
@@ -1067,10 +1067,10 @@
       "totalIn": 17470,
       "totalOut": 15070,
       "currentStock": 2400,
-      "dailyRate": 56,
-      "monthlyRate": 1681,
+      "dailyRate": 55.8,
+      "monthlyRate": 1674,
       "daysLeft": 43,
-      "reorderQty": 2521,
+      "reorderQty": 2512,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -1080,18 +1080,18 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 1400,
-          "dailyRate": 46.7,
-          "monthlyRate": 1400,
-          "daysLeft": 51,
-          "reorderQty": 2100
+          "totalOut": 1100,
+          "dailyRate": 36.7,
+          "monthlyRate": 1100,
+          "daysLeft": 65,
+          "reorderQty": 1650
         },
         "90": {
-          "totalOut": 5700,
-          "dailyRate": 63.3,
-          "monthlyRate": 1900,
-          "daysLeft": 38,
-          "reorderQty": 2850
+          "totalOut": 5000,
+          "dailyRate": 55.6,
+          "monthlyRate": 1667,
+          "daysLeft": 43,
+          "reorderQty": 2500
         }
       },
       "trend": [
@@ -1173,10 +1173,10 @@
       "totalIn": 14140,
       "totalOut": 14590,
       "currentStock": -450,
-      "dailyRate": 54.2,
-      "monthlyRate": 1627,
+      "dailyRate": 54,
+      "monthlyRate": 1621,
       "daysLeft": -8,
-      "reorderQty": 2441,
+      "reorderQty": 2432,
       "periods": {
         "7": {
           "totalOut": 200,
@@ -1279,10 +1279,10 @@
       "totalIn": 15384,
       "totalOut": 13514,
       "currentStock": 1870,
-      "dailyRate": 50.2,
-      "monthlyRate": 1507,
+      "dailyRate": 50.1,
+      "monthlyRate": 1502,
       "daysLeft": 37,
-      "reorderQty": 2261,
+      "reorderQty": 2252,
       "periods": {
         "7": {
           "totalOut": 210,
@@ -1292,18 +1292,18 @@
           "reorderQty": 1350
         },
         "30": {
-          "totalOut": 1261,
-          "dailyRate": 42,
-          "monthlyRate": 1261,
-          "daysLeft": 44,
-          "reorderQty": 1892
+          "totalOut": 1211,
+          "dailyRate": 40.4,
+          "monthlyRate": 1211,
+          "daysLeft": 46,
+          "reorderQty": 1817
         },
         "90": {
-          "totalOut": 3961,
-          "dailyRate": 44,
-          "monthlyRate": 1320,
-          "daysLeft": 42,
-          "reorderQty": 1981
+          "totalOut": 3861,
+          "dailyRate": 42.9,
+          "monthlyRate": 1287,
+          "daysLeft": 44,
+          "reorderQty": 1931
         }
       },
       "trend": [
@@ -1385,10 +1385,10 @@
       "totalIn": 13260,
       "totalOut": 12060,
       "currentStock": 1200,
-      "dailyRate": 44.8,
-      "monthlyRate": 1345,
+      "dailyRate": 44.7,
+      "monthlyRate": 1340,
       "daysLeft": 27,
-      "reorderQty": 2017,
+      "reorderQty": 2010,
       "periods": {
         "7": {
           "totalOut": 180,
@@ -1398,11 +1398,11 @@
           "reorderQty": 1157
         },
         "30": {
-          "totalOut": 1200,
-          "dailyRate": 40,
-          "monthlyRate": 1200,
-          "daysLeft": 30,
-          "reorderQty": 1800
+          "totalOut": 1140,
+          "dailyRate": 38,
+          "monthlyRate": 1140,
+          "daysLeft": 32,
+          "reorderQty": 1710
         },
         "90": {
           "totalOut": 3660,
@@ -1491,10 +1491,10 @@
       "totalIn": 11800,
       "totalOut": 11200,
       "currentStock": 600,
-      "dailyRate": 41.6,
-      "monthlyRate": 1249,
+      "dailyRate": 41.5,
+      "monthlyRate": 1244,
       "daysLeft": 14,
-      "reorderQty": 1874,
+      "reorderQty": 1867,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -1595,32 +1595,32 @@
       "loc": "Jhilmil",
       "unit": "Pcs",
       "totalIn": 12600,
-      "totalOut": 10800,
-      "currentStock": 1800,
-      "dailyRate": 40.1,
-      "monthlyRate": 1204,
-      "daysLeft": 45,
-      "reorderQty": 1807,
+      "totalOut": 10900,
+      "currentStock": 1700,
+      "dailyRate": 40.4,
+      "monthlyRate": 1211,
+      "daysLeft": 42,
+      "reorderQty": 1817,
       "periods": {
         "7": {
-          "totalOut": 1300,
-          "dailyRate": 185.7,
-          "monthlyRate": 5571,
-          "daysLeft": 10,
-          "reorderQty": 8357
+          "totalOut": 1400,
+          "dailyRate": 200,
+          "monthlyRate": 6000,
+          "daysLeft": 9,
+          "reorderQty": 9000
         },
         "30": {
-          "totalOut": 2400,
-          "dailyRate": 80,
-          "monthlyRate": 2400,
-          "daysLeft": 23,
-          "reorderQty": 3600
+          "totalOut": 2500,
+          "dailyRate": 83.3,
+          "monthlyRate": 2500,
+          "daysLeft": 20,
+          "reorderQty": 3750
         },
         "90": {
           "totalOut": 4300,
           "dailyRate": 47.8,
           "monthlyRate": 1433,
-          "daysLeft": 38,
+          "daysLeft": 36,
           "reorderQty": 2150
         }
       },
@@ -1663,7 +1663,7 @@
         800,
         100,
         400,
-        1000
+        1100
       ],
       "monthlyOut": [
         0,
@@ -1687,7 +1687,7 @@
         1800,
         500,
         1300,
-        2300
+        2400
       ],
       "yoy": {
         "month": "2026-11",
@@ -1703,10 +1703,10 @@
       "totalIn": 13092,
       "totalOut": 9948,
       "currentStock": 3144,
-      "dailyRate": 37,
-      "monthlyRate": 1109,
+      "dailyRate": 36.8,
+      "monthlyRate": 1105,
       "daysLeft": 85,
-      "reorderQty": 1664,
+      "reorderQty": 1658,
       "periods": {
         "7": {
           "totalOut": 24,
@@ -1809,10 +1809,10 @@
       "totalIn": 13800,
       "totalOut": 9852,
       "currentStock": 3948,
-      "dailyRate": 36.6,
-      "monthlyRate": 1099,
+      "dailyRate": 36.5,
+      "monthlyRate": 1095,
       "daysLeft": 108,
-      "reorderQty": 1648,
+      "reorderQty": 1642,
       "periods": {
         "7": {
           "totalOut": 300,
@@ -1829,11 +1829,11 @@
           "reorderQty": 1800
         },
         "90": {
-          "totalOut": 3052,
-          "dailyRate": 33.9,
-          "monthlyRate": 1017,
-          "daysLeft": 116,
-          "reorderQty": 1526
+          "totalOut": 2852,
+          "dailyRate": 31.7,
+          "monthlyRate": 951,
+          "daysLeft": 125,
+          "reorderQty": 1426
         }
       },
       "trend": [
@@ -1913,32 +1913,32 @@
       "loc": "Jhilmil",
       "unit": "Pcs",
       "totalIn": 15980,
-      "totalOut": 9342,
-      "currentStock": 6638,
-      "dailyRate": 34.7,
-      "monthlyRate": 1042,
-      "daysLeft": 191,
-      "reorderQty": 1563,
+      "totalOut": 9692,
+      "currentStock": 6288,
+      "dailyRate": 35.9,
+      "monthlyRate": 1077,
+      "daysLeft": 175,
+      "reorderQty": 1615,
       "periods": {
         "7": {
-          "totalOut": 2450,
-          "dailyRate": 350,
-          "monthlyRate": 10500,
-          "daysLeft": 19,
-          "reorderQty": 15750
+          "totalOut": 2800,
+          "dailyRate": 400,
+          "monthlyRate": 12000,
+          "daysLeft": 16,
+          "reorderQty": 18000
         },
         "30": {
-          "totalOut": 3850,
-          "dailyRate": 128.3,
-          "monthlyRate": 3850,
-          "daysLeft": 52,
-          "reorderQty": 5775
+          "totalOut": 4200,
+          "dailyRate": 140,
+          "monthlyRate": 4200,
+          "daysLeft": 45,
+          "reorderQty": 6300
         },
         "90": {
           "totalOut": 5612,
           "dailyRate": 62.4,
           "monthlyRate": 1871,
-          "daysLeft": 106,
+          "daysLeft": 101,
           "reorderQty": 2806
         }
       },
@@ -1981,7 +1981,7 @@
         0,
         0,
         3150,
-        700
+        1050
       ],
       "monthlyOut": [
         0,
@@ -2005,7 +2005,7 @@
         4430,
         1062,
         0,
-        3850
+        4200
       ],
       "yoy": {
         "month": "2026-11",
@@ -2021,10 +2021,10 @@
       "totalIn": 10000,
       "totalOut": 9300,
       "currentStock": 700,
-      "dailyRate": 34.6,
-      "monthlyRate": 1037,
+      "dailyRate": 34.4,
+      "monthlyRate": 1033,
       "daysLeft": 20,
-      "reorderQty": 1556,
+      "reorderQty": 1550,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -2125,33 +2125,33 @@
       "loc": "A9",
       "unit": "Pcs",
       "totalIn": 9048,
-      "totalOut": 8364,
-      "currentStock": 684,
-      "dailyRate": 31.1,
-      "monthlyRate": 933,
-      "daysLeft": 22,
-      "reorderQty": 1399,
+      "totalOut": 8412,
+      "currentStock": 636,
+      "dailyRate": 31.2,
+      "monthlyRate": 935,
+      "daysLeft": 20,
+      "reorderQty": 1402,
       "periods": {
         "7": {
-          "totalOut": 72,
-          "dailyRate": 10.3,
-          "monthlyRate": 309,
-          "daysLeft": 67,
-          "reorderQty": 463
+          "totalOut": 120,
+          "dailyRate": 17.1,
+          "monthlyRate": 514,
+          "daysLeft": 37,
+          "reorderQty": 771
         },
         "30": {
-          "totalOut": 1260,
-          "dailyRate": 42,
-          "monthlyRate": 1260,
-          "daysLeft": 16,
-          "reorderQty": 1890
+          "totalOut": 1308,
+          "dailyRate": 43.6,
+          "monthlyRate": 1308,
+          "daysLeft": 15,
+          "reorderQty": 1962
         },
         "90": {
-          "totalOut": 3768,
-          "dailyRate": 41.9,
-          "monthlyRate": 1256,
-          "daysLeft": 16,
-          "reorderQty": 1884
+          "totalOut": 3816,
+          "dailyRate": 42.4,
+          "monthlyRate": 1272,
+          "daysLeft": 15,
+          "reorderQty": 1908
         }
       },
       "trend": [
@@ -2193,7 +2193,7 @@
         624,
         204,
         168,
-        48
+        96
       ],
       "monthlyOut": [
         0,
@@ -2217,7 +2217,7 @@
         564,
         1140,
         1488,
-        1140
+        1188
       ],
       "yoy": {
         "month": "2026-11",
@@ -2233,10 +2233,10 @@
       "totalIn": 12232,
       "totalOut": 7960,
       "currentStock": 4272,
-      "dailyRate": 29.6,
-      "monthlyRate": 888,
-      "daysLeft": 144,
-      "reorderQty": 1332,
+      "dailyRate": 29.5,
+      "monthlyRate": 884,
+      "daysLeft": 145,
+      "reorderQty": 1327,
       "periods": {
         "7": {
           "totalOut": 528,
@@ -2339,10 +2339,10 @@
       "totalIn": 8000,
       "totalOut": 7920,
       "currentStock": 80,
-      "dailyRate": 29.4,
-      "monthlyRate": 883,
+      "dailyRate": 29.3,
+      "monthlyRate": 880,
       "daysLeft": 3,
-      "reorderQty": 1325,
+      "reorderQty": 1320,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -2443,33 +2443,33 @@
       "loc": "Jhilmil",
       "unit": "Pcs",
       "totalIn": 9400,
-      "totalOut": 7650,
-      "currentStock": 1750,
-      "dailyRate": 28.4,
-      "monthlyRate": 853,
-      "daysLeft": 62,
-      "reorderQty": 1280,
+      "totalOut": 7700,
+      "currentStock": 1700,
+      "dailyRate": 28.5,
+      "monthlyRate": 856,
+      "daysLeft": 60,
+      "reorderQty": 1283,
       "periods": {
         "7": {
-          "totalOut": 250,
-          "dailyRate": 35.7,
-          "monthlyRate": 1071,
-          "daysLeft": 49,
-          "reorderQty": 1607
+          "totalOut": 300,
+          "dailyRate": 42.9,
+          "monthlyRate": 1286,
+          "daysLeft": 40,
+          "reorderQty": 1929
         },
         "30": {
-          "totalOut": 250,
-          "dailyRate": 8.3,
-          "monthlyRate": 250,
-          "daysLeft": 210,
-          "reorderQty": 375
+          "totalOut": 300,
+          "dailyRate": 10,
+          "monthlyRate": 300,
+          "daysLeft": 170,
+          "reorderQty": 450
         },
         "90": {
-          "totalOut": 950,
-          "dailyRate": 10.6,
-          "monthlyRate": 317,
-          "daysLeft": 166,
-          "reorderQty": 475
+          "totalOut": 900,
+          "dailyRate": 10,
+          "monthlyRate": 300,
+          "daysLeft": 170,
+          "reorderQty": 450
         }
       },
       "trend": [
@@ -2511,7 +2511,7 @@
         0,
         0,
         0,
-        250
+        300
       ],
       "monthlyOut": [
         0,
@@ -2535,7 +2535,7 @@
         1300,
         500,
         0,
-        250
+        300
       ],
       "yoy": {
         "month": "2026-11",
@@ -2549,33 +2549,33 @@
       "loc": "Jhilmil",
       "unit": "Pcs",
       "totalIn": 9400,
-      "totalOut": 7650,
-      "currentStock": 1750,
-      "dailyRate": 28.4,
-      "monthlyRate": 853,
-      "daysLeft": 62,
-      "reorderQty": 1280,
+      "totalOut": 7700,
+      "currentStock": 1700,
+      "dailyRate": 28.5,
+      "monthlyRate": 856,
+      "daysLeft": 60,
+      "reorderQty": 1283,
       "periods": {
         "7": {
-          "totalOut": 250,
-          "dailyRate": 35.7,
-          "monthlyRate": 1071,
-          "daysLeft": 49,
-          "reorderQty": 1607
+          "totalOut": 300,
+          "dailyRate": 42.9,
+          "monthlyRate": 1286,
+          "daysLeft": 40,
+          "reorderQty": 1929
         },
         "30": {
-          "totalOut": 250,
-          "dailyRate": 8.3,
-          "monthlyRate": 250,
-          "daysLeft": 210,
-          "reorderQty": 375
+          "totalOut": 300,
+          "dailyRate": 10,
+          "monthlyRate": 300,
+          "daysLeft": 170,
+          "reorderQty": 450
         },
         "90": {
-          "totalOut": 950,
-          "dailyRate": 10.6,
-          "monthlyRate": 317,
-          "daysLeft": 166,
-          "reorderQty": 475
+          "totalOut": 900,
+          "dailyRate": 10,
+          "monthlyRate": 300,
+          "daysLeft": 170,
+          "reorderQty": 450
         }
       },
       "trend": [
@@ -2617,7 +2617,7 @@
         0,
         0,
         0,
-        250
+        300
       ],
       "monthlyOut": [
         0,
@@ -2641,7 +2641,7 @@
         1300,
         500,
         0,
-        250
+        300
       ],
       "yoy": {
         "month": "2026-11",
@@ -2657,10 +2657,10 @@
       "totalIn": 7590,
       "totalOut": 7590,
       "currentStock": 0,
-      "dailyRate": 28.2,
-      "monthlyRate": 846,
+      "dailyRate": 28.1,
+      "monthlyRate": 843,
       "daysLeft": 0,
-      "reorderQty": 1270,
+      "reorderQty": 1265,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -2763,10 +2763,10 @@
       "totalIn": 8890,
       "totalOut": 7440,
       "currentStock": 1450,
-      "dailyRate": 27.7,
-      "monthlyRate": 830,
-      "daysLeft": 52,
-      "reorderQty": 1245,
+      "dailyRate": 27.6,
+      "monthlyRate": 827,
+      "daysLeft": 53,
+      "reorderQty": 1240,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -2869,10 +2869,10 @@
       "totalIn": 8520,
       "totalOut": 7260,
       "currentStock": 1260,
-      "dailyRate": 27,
-      "monthlyRate": 810,
+      "dailyRate": 26.9,
+      "monthlyRate": 807,
       "daysLeft": 47,
-      "reorderQty": 1214,
+      "reorderQty": 1210,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -2975,10 +2975,10 @@
       "totalIn": 7100,
       "totalOut": 6940,
       "currentStock": 160,
-      "dailyRate": 25.8,
-      "monthlyRate": 774,
+      "dailyRate": 25.7,
+      "monthlyRate": 771,
       "daysLeft": 6,
-      "reorderQty": 1161,
+      "reorderQty": 1157,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -3081,10 +3081,10 @@
       "totalIn": 21000,
       "totalOut": 6000,
       "currentStock": 15000,
-      "dailyRate": 22.3,
-      "monthlyRate": 669,
-      "daysLeft": 673,
-      "reorderQty": 1004,
+      "dailyRate": 22.2,
+      "monthlyRate": 667,
+      "daysLeft": 675,
+      "reorderQty": 1000,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -3175,6 +3175,112 @@
       ]
     },
     {
+      "name": "Solar Flag India (SOL031)",
+      "cat": "Solar Perfume",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 6300,
+      "totalOut": 6000,
+      "currentStock": 300,
+      "dailyRate": 22.2,
+      "monthlyRate": 667,
+      "daysLeft": 14,
+      "reorderQty": 1000,
+      "periods": {
+        "7": {
+          "totalOut": 400,
+          "dailyRate": 57.1,
+          "monthlyRate": 1714,
+          "daysLeft": 5,
+          "reorderQty": 2571
+        },
+        "30": {
+          "totalOut": 1700,
+          "dailyRate": 56.7,
+          "monthlyRate": 1700,
+          "daysLeft": 5,
+          "reorderQty": 2550
+        },
+        "90": {
+          "totalOut": 1800,
+          "dailyRate": 20,
+          "monthlyRate": 600,
+          "daysLeft": 15,
+          "reorderQty": 900
+        }
+      },
+      "trend": [
+        600,
+        700,
+        300,
+        400,
+        250,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        50,
+        200,
+        300,
+        100,
+        300,
+        400,
+        200,
+        100,
+        100,
+        250,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1000,
+        100,
+        300,
+        300
+      ],
+      "monthlyOut": [
+        0,
+        232,
+        270,
+        308,
+        100,
+        500,
+        350,
+        250,
+        350,
+        450,
+        0,
+        0,
+        700,
+        2150,
+        100,
+        0,
+        200,
+        1050,
+        750,
+        50,
+        0,
+        1700
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 0,
+        "prev": 350
+      }
+    },
+    {
       "name": "Door Guard 3R 2164 (DG005)",
       "cat": "Door Guard",
       "loc": "Jhilmil",
@@ -3182,10 +3288,10 @@
       "totalIn": 7500,
       "totalOut": 5860,
       "currentStock": 1640,
-      "dailyRate": 21.8,
-      "monthlyRate": 654,
-      "daysLeft": 75,
-      "reorderQty": 980,
+      "dailyRate": 21.7,
+      "monthlyRate": 651,
+      "daysLeft": 76,
+      "reorderQty": 977,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -3195,11 +3301,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 500,
-          "dailyRate": 16.7,
-          "monthlyRate": 500,
-          "daysLeft": 98,
-          "reorderQty": 750
+          "totalOut": 400,
+          "dailyRate": 13.3,
+          "monthlyRate": 400,
+          "daysLeft": 123,
+          "reorderQty": 600
         },
         "90": {
           "totalOut": 1200,
@@ -3288,10 +3394,10 @@
       "totalIn": 6700,
       "totalOut": 5800,
       "currentStock": 900,
-      "dailyRate": 21.6,
-      "monthlyRate": 647,
+      "dailyRate": 21.5,
+      "monthlyRate": 644,
       "daysLeft": 42,
-      "reorderQty": 970,
+      "reorderQty": 967,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -3387,112 +3493,6 @@
       }
     },
     {
-      "name": "Solar Flag India (SOL031)",
-      "cat": "Solar Perfume",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 6300,
-      "totalOut": 5800,
-      "currentStock": 500,
-      "dailyRate": 21.6,
-      "monthlyRate": 647,
-      "daysLeft": 23,
-      "reorderQty": 970,
-      "periods": {
-        "7": {
-          "totalOut": 200,
-          "dailyRate": 28.6,
-          "monthlyRate": 857,
-          "daysLeft": 18,
-          "reorderQty": 1286
-        },
-        "30": {
-          "totalOut": 1500,
-          "dailyRate": 50,
-          "monthlyRate": 1500,
-          "daysLeft": 10,
-          "reorderQty": 2250
-        },
-        "90": {
-          "totalOut": 1600,
-          "dailyRate": 17.8,
-          "monthlyRate": 533,
-          "daysLeft": 28,
-          "reorderQty": 800
-        }
-      },
-      "trend": [
-        600,
-        700,
-        300,
-        400,
-        250,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        50,
-        200,
-        300,
-        100,
-        300,
-        400,
-        200,
-        100,
-        100,
-        250,
-        50,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1000,
-        100,
-        300,
-        100
-      ],
-      "monthlyOut": [
-        0,
-        232,
-        270,
-        308,
-        100,
-        500,
-        350,
-        250,
-        350,
-        450,
-        0,
-        0,
-        700,
-        2150,
-        100,
-        0,
-        200,
-        1050,
-        750,
-        50,
-        0,
-        1500
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 0,
-        "prev": 350
-      }
-    },
-    {
       "name": "Blind Spot Mirror 054 (BSM021)",
       "cat": "Blind Spot Mirror",
       "loc": "Jhilmil",
@@ -3500,10 +3500,10 @@
       "totalIn": 5800,
       "totalOut": 5700,
       "currentStock": 100,
-      "dailyRate": 21.2,
-      "monthlyRate": 636,
+      "dailyRate": 21.1,
+      "monthlyRate": 633,
       "daysLeft": 5,
-      "reorderQty": 954,
+      "reorderQty": 950,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -3607,9 +3607,9 @@
       "totalOut": 5605,
       "currentStock": 500,
       "dailyRate": 20.8,
-      "monthlyRate": 625,
+      "monthlyRate": 623,
       "daysLeft": 24,
-      "reorderQty": 938,
+      "reorderQty": 934,
       "periods": {
         "7": {
           "totalOut": 100,
@@ -3713,9 +3713,9 @@
       "totalOut": 5500,
       "currentStock": 3590,
       "dailyRate": 20.4,
-      "monthlyRate": 613,
+      "monthlyRate": 611,
       "daysLeft": 176,
-      "reorderQty": 920,
+      "reorderQty": 917,
       "periods": {
         "7": {
           "totalOut": 100,
@@ -3725,11 +3725,11 @@
           "reorderQty": 643
         },
         "30": {
-          "totalOut": 900,
-          "dailyRate": 30,
-          "monthlyRate": 900,
-          "daysLeft": 120,
-          "reorderQty": 1350
+          "totalOut": 700,
+          "dailyRate": 23.3,
+          "monthlyRate": 700,
+          "daysLeft": 154,
+          "reorderQty": 1050
         },
         "90": {
           "totalOut": 1900,
@@ -3818,10 +3818,10 @@
       "totalIn": 5484,
       "totalOut": 5488,
       "currentStock": -4,
-      "dailyRate": 20.4,
-      "monthlyRate": 612,
+      "dailyRate": 20.3,
+      "monthlyRate": 610,
       "daysLeft": 0,
-      "reorderQty": 918,
+      "reorderQty": 915,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -3924,10 +3924,10 @@
       "totalIn": 6340,
       "totalOut": 5240,
       "currentStock": 1100,
-      "dailyRate": 19.5,
-      "monthlyRate": 584,
-      "daysLeft": 56,
-      "reorderQty": 877,
+      "dailyRate": 19.4,
+      "monthlyRate": 582,
+      "daysLeft": 57,
+      "reorderQty": 873,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -3937,11 +3937,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 1000,
-          "dailyRate": 33.3,
-          "monthlyRate": 1000,
-          "daysLeft": 33,
-          "reorderQty": 1500
+          "totalOut": 500,
+          "dailyRate": 16.7,
+          "monthlyRate": 500,
+          "daysLeft": 66,
+          "reorderQty": 750
         },
         "90": {
           "totalOut": 2500,
@@ -4030,10 +4030,10 @@
       "totalIn": 5850,
       "totalOut": 5220,
       "currentStock": 630,
-      "dailyRate": 19.4,
-      "monthlyRate": 582,
-      "daysLeft": 32,
-      "reorderQty": 873,
+      "dailyRate": 19.3,
+      "monthlyRate": 580,
+      "daysLeft": 33,
+      "reorderQty": 870,
       "periods": {
         "7": {
           "totalOut": 100,
@@ -4043,11 +4043,11 @@
           "reorderQty": 643
         },
         "30": {
-          "totalOut": 600,
-          "dailyRate": 20,
-          "monthlyRate": 600,
-          "daysLeft": 32,
-          "reorderQty": 900
+          "totalOut": 300,
+          "dailyRate": 10,
+          "monthlyRate": 300,
+          "daysLeft": 63,
+          "reorderQty": 450
         },
         "90": {
           "totalOut": 1350,
@@ -4129,6 +4129,112 @@
       }
     },
     {
+      "name": "Touch Up Tyre Cleaner (CP003)",
+      "cat": "Car Polish",
+      "loc": "A9",
+      "unit": "Pcs",
+      "totalIn": 6480,
+      "totalOut": 5196,
+      "currentStock": 1284,
+      "dailyRate": 19.2,
+      "monthlyRate": 577,
+      "daysLeft": 67,
+      "reorderQty": 866,
+      "periods": {
+        "7": {
+          "totalOut": 72,
+          "dailyRate": 10.3,
+          "monthlyRate": 309,
+          "daysLeft": 125,
+          "reorderQty": 463
+        },
+        "30": {
+          "totalOut": 492,
+          "dailyRate": 16.4,
+          "monthlyRate": 492,
+          "daysLeft": 78,
+          "reorderQty": 738
+        },
+        "90": {
+          "totalOut": 1776,
+          "dailyRate": 19.7,
+          "monthlyRate": 592,
+          "daysLeft": 65,
+          "reorderQty": 888
+        }
+      },
+      "trend": [
+        120,
+        456,
+        72,
+        96,
+        216,
+        288,
+        12,
+        372,
+        48,
+        72,
+        24,
+        96,
+        60,
+        264,
+        24,
+        192,
+        0,
+        24,
+        204,
+        48,
+        0,
+        72,
+        588,
+        48,
+        0,
+        60,
+        48,
+        0,
+        0,
+        480,
+        144,
+        96,
+        0,
+        432,
+        252,
+        48,
+        168,
+        24,
+        48
+      ],
+      "monthlyOut": [
+        0,
+        1176,
+        600,
+        72,
+        1296,
+        1344,
+        444,
+        1200,
+        1212,
+        420,
+        0,
+        0,
+        996,
+        768,
+        888,
+        276,
+        480,
+        348,
+        696,
+        528,
+        924,
+        288
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 924,
+        "prev": 1212
+      }
+    },
+    {
       "name": "Antenna Shark Fin Hybrid Painted (ANT005)",
       "cat": "Antenna",
       "loc": "Jhilmil",
@@ -4136,10 +4242,10 @@
       "totalIn": 7811,
       "totalOut": 5162,
       "currentStock": 2649,
-      "dailyRate": 19.2,
-      "monthlyRate": 576,
-      "daysLeft": 138,
-      "reorderQty": 864,
+      "dailyRate": 19.1,
+      "monthlyRate": 574,
+      "daysLeft": 139,
+      "reorderQty": 860,
       "periods": {
         "7": {
           "totalOut": 40,
@@ -4235,112 +4341,6 @@
       }
     },
     {
-      "name": "Touch Up Tyre Cleaner (CP003)",
-      "cat": "Car Polish",
-      "loc": "A9",
-      "unit": "Pcs",
-      "totalIn": 6480,
-      "totalOut": 5148,
-      "currentStock": 1332,
-      "dailyRate": 19.1,
-      "monthlyRate": 574,
-      "daysLeft": 70,
-      "reorderQty": 861,
-      "periods": {
-        "7": {
-          "totalOut": 24,
-          "dailyRate": 3.4,
-          "monthlyRate": 103,
-          "daysLeft": 389,
-          "reorderQty": 154
-        },
-        "30": {
-          "totalOut": 444,
-          "dailyRate": 14.8,
-          "monthlyRate": 444,
-          "daysLeft": 90,
-          "reorderQty": 666
-        },
-        "90": {
-          "totalOut": 1728,
-          "dailyRate": 19.2,
-          "monthlyRate": 576,
-          "daysLeft": 69,
-          "reorderQty": 864
-        }
-      },
-      "trend": [
-        120,
-        456,
-        72,
-        96,
-        216,
-        288,
-        12,
-        372,
-        48,
-        72,
-        24,
-        96,
-        60,
-        264,
-        24,
-        192,
-        0,
-        24,
-        204,
-        48,
-        0,
-        72,
-        588,
-        48,
-        0,
-        60,
-        48,
-        0,
-        0,
-        480,
-        144,
-        96,
-        0,
-        432,
-        252,
-        48,
-        168,
-        24,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        1176,
-        600,
-        72,
-        1296,
-        1344,
-        444,
-        1200,
-        1212,
-        420,
-        0,
-        0,
-        996,
-        768,
-        888,
-        276,
-        480,
-        348,
-        696,
-        528,
-        924,
-        240
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 924,
-        "prev": 1212
-      }
-    },
-    {
       "name": "Bumper Clip Big (OTH018)",
       "cat": "Other",
       "loc": "Jhilmil",
@@ -4348,10 +4348,10 @@
       "totalIn": 7000,
       "totalOut": 5060,
       "currentStock": 1940,
-      "dailyRate": 18.8,
-      "monthlyRate": 564,
-      "daysLeft": 103,
-      "reorderQty": 846,
+      "dailyRate": 18.7,
+      "monthlyRate": 562,
+      "daysLeft": 104,
+      "reorderQty": 843,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -4454,10 +4454,10 @@
       "totalIn": 5577,
       "totalOut": 4727,
       "currentStock": 850,
-      "dailyRate": 17.6,
-      "monthlyRate": 527,
-      "daysLeft": 48,
-      "reorderQty": 791,
+      "dailyRate": 17.5,
+      "monthlyRate": 525,
+      "daysLeft": 49,
+      "reorderQty": 788,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -4561,9 +4561,9 @@
       "totalOut": 4500,
       "currentStock": 400,
       "dailyRate": 16.7,
-      "monthlyRate": 502,
+      "monthlyRate": 500,
       "daysLeft": 24,
-      "reorderQty": 753,
+      "reorderQty": 750,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -4667,9 +4667,9 @@
       "totalOut": 4364,
       "currentStock": 636,
       "dailyRate": 16.2,
-      "monthlyRate": 487,
+      "monthlyRate": 485,
       "daysLeft": 39,
-      "reorderQty": 730,
+      "reorderQty": 727,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -4772,10 +4772,10 @@
       "totalIn": 4375,
       "totalOut": 4355,
       "currentStock": 20,
-      "dailyRate": 16.2,
-      "monthlyRate": 486,
+      "dailyRate": 16.1,
+      "monthlyRate": 484,
       "daysLeft": 1,
-      "reorderQty": 729,
+      "reorderQty": 726,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -4785,11 +4785,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 25,
-          "dailyRate": 0.8,
-          "monthlyRate": 25,
-          "daysLeft": 24,
-          "reorderQty": 38
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
         },
         "90": {
           "totalOut": 2575,
@@ -4878,10 +4878,10 @@
       "totalIn": 4248,
       "totalOut": 4248,
       "currentStock": 0,
-      "dailyRate": 15.8,
-      "monthlyRate": 474,
+      "dailyRate": 15.7,
+      "monthlyRate": 472,
       "daysLeft": 0,
-      "reorderQty": 711,
+      "reorderQty": 708,
       "periods": {
         "7": {
           "totalOut": 24,
@@ -4891,11 +4891,11 @@
           "reorderQty": 154
         },
         "30": {
-          "totalOut": 456,
-          "dailyRate": 15.2,
-          "monthlyRate": 456,
+          "totalOut": 360,
+          "dailyRate": 12,
+          "monthlyRate": 360,
           "daysLeft": 0,
-          "reorderQty": 684
+          "reorderQty": 540
         },
         "90": {
           "totalOut": 2076,
@@ -4985,9 +4985,9 @@
       "totalOut": 4200,
       "currentStock": 0,
       "dailyRate": 15.6,
-      "monthlyRate": 468,
+      "monthlyRate": 467,
       "daysLeft": 0,
-      "reorderQty": 703,
+      "reorderQty": 700,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -5091,9 +5091,9 @@
       "totalOut": 4146,
       "currentStock": 0,
       "dailyRate": 15.4,
-      "monthlyRate": 462,
+      "monthlyRate": 461,
       "daysLeft": 0,
-      "reorderQty": 694,
+      "reorderQty": 691,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -5196,10 +5196,10 @@
       "totalIn": 5500,
       "totalOut": 4000,
       "currentStock": 1500,
-      "dailyRate": 14.9,
-      "monthlyRate": 446,
+      "dailyRate": 14.8,
+      "monthlyRate": 444,
       "daysLeft": 101,
-      "reorderQty": 669,
+      "reorderQty": 667,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -5297,10 +5297,10 @@
       "totalIn": 4728,
       "totalOut": 3864,
       "currentStock": 864,
-      "dailyRate": 14.4,
-      "monthlyRate": 431,
+      "dailyRate": 14.3,
+      "monthlyRate": 429,
       "daysLeft": 60,
-      "reorderQty": 646,
+      "reorderQty": 644,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -5396,112 +5396,6 @@
       }
     },
     {
-      "name": "Micro Fiber Cloth D/C 40*60 600 GSM (MC007)",
-      "cat": "Microfiber Cloth",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 3750,
-      "totalOut": 3850,
-      "currentStock": -100,
-      "dailyRate": 14.3,
-      "monthlyRate": 429,
-      "daysLeft": -7,
-      "reorderQty": 644,
-      "periods": {
-        "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "30": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "90": {
-          "totalOut": 600,
-          "dailyRate": 6.7,
-          "monthlyRate": 200,
-          "daysLeft": -15,
-          "reorderQty": 300
-        }
-      },
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3250,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        500,
-        0,
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        300,
-        2400,
-        1500,
-        1800,
-        2250,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3250,
-        0,
-        500,
-        100,
-        0
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 100,
-        "prev": 1500
-      }
-    },
-    {
       "name": "Steering Knob Ipop In Box Local (SK007)",
       "cat": "Steering Knob",
       "loc": "A9",
@@ -5509,10 +5403,10 @@
       "totalIn": 7138,
       "totalOut": 3836,
       "currentStock": 3302,
-      "dailyRate": 14.3,
-      "monthlyRate": 428,
+      "dailyRate": 14.2,
+      "monthlyRate": 426,
       "daysLeft": 232,
-      "reorderQty": 642,
+      "reorderQty": 639,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -5610,10 +5504,10 @@
       "totalIn": 8510,
       "totalOut": 3810,
       "currentStock": 4700,
-      "dailyRate": 14.2,
-      "monthlyRate": 425,
-      "daysLeft": 332,
-      "reorderQty": 637,
+      "dailyRate": 14.1,
+      "monthlyRate": 423,
+      "daysLeft": 333,
+      "reorderQty": 635,
       "periods": {
         "7": {
           "totalOut": 100,
@@ -5709,6 +5603,112 @@
       }
     },
     {
+      "name": "Micro Fiber Cloth D/C 40*60 600 GSM (MC007)",
+      "cat": "Microfiber Cloth",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 3750,
+      "totalOut": 3750,
+      "currentStock": 0,
+      "dailyRate": 13.9,
+      "monthlyRate": 417,
+      "daysLeft": 0,
+      "reorderQty": 625,
+      "periods": {
+        "7": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        },
+        "30": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        },
+        "90": {
+          "totalOut": 500,
+          "dailyRate": 5.6,
+          "monthlyRate": 167,
+          "daysLeft": 0,
+          "reorderQty": 250
+        }
+      },
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3250,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        500,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "monthlyOut": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        300,
+        2400,
+        1500,
+        1800,
+        2250,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3250,
+        0,
+        500,
+        0,
+        0
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 0,
+        "prev": 1500
+      }
+    },
+    {
       "name": "Door Guard G-POP Korea (DG025)",
       "cat": "Door Guard",
       "loc": "Jhilmil",
@@ -5717,9 +5717,9 @@
       "totalOut": 3720,
       "currentStock": 240,
       "dailyRate": 13.8,
-      "monthlyRate": 415,
+      "monthlyRate": 413,
       "daysLeft": 17,
-      "reorderQty": 622,
+      "reorderQty": 620,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -5822,10 +5822,10 @@
       "totalIn": 3900,
       "totalOut": 3700,
       "currentStock": 200,
-      "dailyRate": 13.8,
-      "monthlyRate": 413,
+      "dailyRate": 13.7,
+      "monthlyRate": 411,
       "daysLeft": 15,
-      "reorderQty": 619,
+      "reorderQty": 617,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -5929,9 +5929,9 @@
       "totalOut": 3696,
       "currentStock": 8304,
       "dailyRate": 13.7,
-      "monthlyRate": 412,
-      "daysLeft": 604,
-      "reorderQty": 618,
+      "monthlyRate": 411,
+      "daysLeft": 607,
+      "reorderQty": 616,
       "periods": {
         "7": {
           "totalOut": 192,
@@ -6035,9 +6035,9 @@
       "totalOut": 3660,
       "currentStock": 744,
       "dailyRate": 13.6,
-      "monthlyRate": 408,
+      "monthlyRate": 407,
       "daysLeft": 55,
-      "reorderQty": 612,
+      "reorderQty": 610,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -6140,10 +6140,10 @@
       "totalIn": 4500,
       "totalOut": 3600,
       "currentStock": 900,
-      "dailyRate": 13.4,
-      "monthlyRate": 401,
-      "daysLeft": 67,
-      "reorderQty": 602,
+      "dailyRate": 13.3,
+      "monthlyRate": 400,
+      "daysLeft": 68,
+      "reorderQty": 600,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -6247,9 +6247,9 @@
       "totalOut": 3590,
       "currentStock": 2472,
       "dailyRate": 13.3,
-      "monthlyRate": 400,
-      "daysLeft": 185,
-      "reorderQty": 601,
+      "monthlyRate": 399,
+      "daysLeft": 186,
+      "reorderQty": 598,
       "periods": {
         "7": {
           "totalOut": 400,
@@ -6259,11 +6259,11 @@
           "reorderQty": 2571
         },
         "30": {
-          "totalOut": 1200,
-          "dailyRate": 40,
-          "monthlyRate": 1200,
-          "daysLeft": 62,
-          "reorderQty": 1800
+          "totalOut": 1100,
+          "dailyRate": 36.7,
+          "monthlyRate": 1100,
+          "daysLeft": 67,
+          "reorderQty": 1650
         },
         "90": {
           "totalOut": 2040,
@@ -6353,9 +6353,9 @@
       "totalOut": 3588,
       "currentStock": 412,
       "dailyRate": 13.3,
-      "monthlyRate": 400,
+      "monthlyRate": 399,
       "daysLeft": 31,
-      "reorderQty": 600,
+      "reorderQty": 598,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -6365,11 +6365,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 355,
-          "dailyRate": 11.8,
-          "monthlyRate": 355,
-          "daysLeft": 35,
-          "reorderQty": 533
+          "totalOut": 325,
+          "dailyRate": 10.8,
+          "monthlyRate": 325,
+          "daysLeft": 38,
+          "reorderQty": 488
         },
         "90": {
           "totalOut": 1100,
@@ -6458,10 +6458,10 @@
       "totalIn": 4155,
       "totalOut": 3569,
       "currentStock": 586,
-      "dailyRate": 13.3,
-      "monthlyRate": 398,
+      "dailyRate": 13.2,
+      "monthlyRate": 397,
       "daysLeft": 44,
-      "reorderQty": 597,
+      "reorderQty": 595,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -6471,11 +6471,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 265,
-          "dailyRate": 8.8,
-          "monthlyRate": 265,
-          "daysLeft": 66,
-          "reorderQty": 398
+          "totalOut": 195,
+          "dailyRate": 6.5,
+          "monthlyRate": 195,
+          "daysLeft": 90,
+          "reorderQty": 293
         },
         "90": {
           "totalOut": 1040,
@@ -6562,33 +6562,33 @@
       "loc": "Jhilmil",
       "unit": "Pcs",
       "totalIn": 4700,
-      "totalOut": 3400,
-      "currentStock": 1300,
-      "dailyRate": 12.6,
-      "monthlyRate": 379,
-      "daysLeft": 103,
-      "reorderQty": 569,
+      "totalOut": 3500,
+      "currentStock": 1200,
+      "dailyRate": 13,
+      "monthlyRate": 389,
+      "daysLeft": 93,
+      "reorderQty": 583,
       "periods": {
         "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
+          "totalOut": 100,
+          "dailyRate": 14.3,
+          "monthlyRate": 429,
+          "daysLeft": 84,
+          "reorderQty": 643
         },
         "30": {
-          "totalOut": 300,
-          "dailyRate": 10,
-          "monthlyRate": 300,
-          "daysLeft": 130,
-          "reorderQty": 450
-        },
-        "90": {
-          "totalOut": 1200,
+          "totalOut": 400,
           "dailyRate": 13.3,
           "monthlyRate": 400,
-          "daysLeft": 98,
+          "daysLeft": 90,
           "reorderQty": 600
+        },
+        "90": {
+          "totalOut": 1300,
+          "dailyRate": 14.4,
+          "monthlyRate": 433,
+          "daysLeft": 83,
+          "reorderQty": 650
         }
       },
       "trend": [
@@ -6630,7 +6630,7 @@
         100,
         100,
         0,
-        0
+        100
       ],
       "monthlyOut": [
         0,
@@ -6654,7 +6654,7 @@
         500,
         600,
         300,
-        300
+        400
       ],
       "yoy": {
         "month": "2026-11",
@@ -6670,10 +6670,10 @@
       "totalIn": 4100,
       "totalOut": 3380,
       "currentStock": 720,
-      "dailyRate": 12.6,
-      "monthlyRate": 377,
-      "daysLeft": 57,
-      "reorderQty": 565,
+      "dailyRate": 12.5,
+      "monthlyRate": 376,
+      "daysLeft": 58,
+      "reorderQty": 563,
       "periods": {
         "7": {
           "totalOut": 140,
@@ -6772,9 +6772,9 @@
       "totalOut": 3240,
       "currentStock": 540,
       "dailyRate": 12,
-      "monthlyRate": 361,
+      "monthlyRate": 360,
       "daysLeft": 45,
-      "reorderQty": 542,
+      "reorderQty": 540,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -6877,10 +6877,10 @@
       "totalIn": 3780,
       "totalOut": 3060,
       "currentStock": 720,
-      "dailyRate": 11.4,
-      "monthlyRate": 341,
-      "daysLeft": 63,
-      "reorderQty": 512,
+      "dailyRate": 11.3,
+      "monthlyRate": 340,
+      "daysLeft": 64,
+      "reorderQty": 510,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -6983,10 +6983,10 @@
       "totalIn": 3200,
       "totalOut": 3000,
       "currentStock": 200,
-      "dailyRate": 11.2,
-      "monthlyRate": 335,
+      "dailyRate": 11.1,
+      "monthlyRate": 333,
       "daysLeft": 18,
-      "reorderQty": 502,
+      "reorderQty": 500,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -6996,11 +6996,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 100,
-          "dailyRate": 3.3,
-          "monthlyRate": 100,
-          "daysLeft": 60,
-          "reorderQty": 150
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
         },
         "90": {
           "totalOut": 500,
@@ -7089,10 +7089,10 @@
       "totalIn": 3963,
       "totalOut": 2950,
       "currentStock": 1013,
-      "dailyRate": 11,
-      "monthlyRate": 329,
-      "daysLeft": 92,
-      "reorderQty": 493,
+      "dailyRate": 10.9,
+      "monthlyRate": 328,
+      "daysLeft": 93,
+      "reorderQty": 492,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -7109,11 +7109,11 @@
           "reorderQty": 0
         },
         "90": {
-          "totalOut": 1250,
-          "dailyRate": 13.9,
-          "monthlyRate": 417,
-          "daysLeft": 73,
-          "reorderQty": 625
+          "totalOut": 1050,
+          "dailyRate": 11.7,
+          "monthlyRate": 350,
+          "daysLeft": 87,
+          "reorderQty": 525
         }
       },
       "trend": [
@@ -7196,9 +7196,9 @@
       "totalOut": 2880,
       "currentStock": 120,
       "dailyRate": 10.7,
-      "monthlyRate": 321,
+      "monthlyRate": 320,
       "daysLeft": 11,
-      "reorderQty": 482,
+      "reorderQty": 480,
       "periods": {
         "7": {
           "totalOut": 80,
@@ -7208,11 +7208,11 @@
           "reorderQty": 514
         },
         "30": {
-          "totalOut": 240,
-          "dailyRate": 8,
-          "monthlyRate": 240,
-          "daysLeft": 15,
-          "reorderQty": 360
+          "totalOut": 200,
+          "dailyRate": 6.7,
+          "monthlyRate": 200,
+          "daysLeft": 18,
+          "reorderQty": 300
         },
         "90": {
           "totalOut": 680,
@@ -7302,9 +7302,9 @@
       "totalOut": 2835,
       "currentStock": 3255,
       "dailyRate": 10.5,
-      "monthlyRate": 316,
-      "daysLeft": 309,
-      "reorderQty": 474,
+      "monthlyRate": 315,
+      "daysLeft": 310,
+      "reorderQty": 473,
       "periods": {
         "7": {
           "totalOut": 30,
@@ -7408,9 +7408,9 @@
       "totalOut": 2800,
       "currentStock": 0,
       "dailyRate": 10.4,
-      "monthlyRate": 312,
+      "monthlyRate": 311,
       "daysLeft": 0,
-      "reorderQty": 468,
+      "reorderQty": 467,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -7514,9 +7514,9 @@
       "totalOut": 2720,
       "currentStock": 7120,
       "dailyRate": 10.1,
-      "monthlyRate": 303,
-      "daysLeft": 704,
-      "reorderQty": 455,
+      "monthlyRate": 302,
+      "daysLeft": 707,
+      "reorderQty": 453,
       "periods": {
         "7": {
           "totalOut": 160,
@@ -7620,9 +7620,9 @@
       "totalOut": 2500,
       "currentStock": 2600,
       "dailyRate": 9.3,
-      "monthlyRate": 279,
-      "daysLeft": 280,
-      "reorderQty": 418,
+      "monthlyRate": 278,
+      "daysLeft": 281,
+      "reorderQty": 417,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -7632,11 +7632,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 200,
-          "dailyRate": 6.7,
-          "monthlyRate": 200,
-          "daysLeft": 390,
-          "reorderQty": 300
+          "totalOut": 100,
+          "dailyRate": 3.3,
+          "monthlyRate": 100,
+          "daysLeft": 780,
+          "reorderQty": 150
         },
         "90": {
           "totalOut": 400,
@@ -7726,9 +7726,9 @@
       "totalOut": 2500,
       "currentStock": 500,
       "dailyRate": 9.3,
-      "monthlyRate": 279,
+      "monthlyRate": 278,
       "daysLeft": 54,
-      "reorderQty": 418,
+      "reorderQty": 417,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -7827,9 +7827,9 @@
       "totalOut": 2480,
       "currentStock": 400,
       "dailyRate": 9.2,
-      "monthlyRate": 277,
-      "daysLeft": 43,
-      "reorderQty": 415,
+      "monthlyRate": 276,
+      "daysLeft": 44,
+      "reorderQty": 413,
       "periods": {
         "7": {
           "totalOut": 180,
@@ -7932,10 +7932,10 @@
       "totalIn": 2450,
       "totalOut": 2470,
       "currentStock": -20,
-      "dailyRate": 9.2,
-      "monthlyRate": 275,
+      "dailyRate": 9.1,
+      "monthlyRate": 274,
       "daysLeft": -2,
-      "reorderQty": 413,
+      "reorderQty": 412,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8039,9 +8039,9 @@
       "totalOut": 2400,
       "currentStock": 0,
       "dailyRate": 8.9,
-      "monthlyRate": 268,
+      "monthlyRate": 267,
       "daysLeft": 0,
-      "reorderQty": 401,
+      "reorderQty": 400,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8140,9 +8140,9 @@
       "totalOut": 2400,
       "currentStock": 0,
       "dailyRate": 8.9,
-      "monthlyRate": 268,
+      "monthlyRate": 267,
       "daysLeft": 0,
-      "reorderQty": 401,
+      "reorderQty": 400,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8241,9 +8241,9 @@
       "totalOut": 2380,
       "currentStock": 900,
       "dailyRate": 8.8,
-      "monthlyRate": 265,
+      "monthlyRate": 264,
       "daysLeft": 102,
-      "reorderQty": 398,
+      "reorderQty": 397,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8347,9 +8347,9 @@
       "totalOut": 2350,
       "currentStock": 0,
       "dailyRate": 8.7,
-      "monthlyRate": 262,
+      "monthlyRate": 261,
       "daysLeft": 0,
-      "reorderQty": 393,
+      "reorderQty": 392,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8453,9 +8453,9 @@
       "totalOut": 2316,
       "currentStock": 0,
       "dailyRate": 8.6,
-      "monthlyRate": 258,
+      "monthlyRate": 257,
       "daysLeft": 0,
-      "reorderQty": 387,
+      "reorderQty": 386,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8472,11 +8472,11 @@
           "reorderQty": 0
         },
         "90": {
-          "totalOut": 480,
-          "dailyRate": 5.3,
-          "monthlyRate": 160,
+          "totalOut": 240,
+          "dailyRate": 2.7,
+          "monthlyRate": 80,
           "daysLeft": 0,
-          "reorderQty": 240
+          "reorderQty": 120
         }
       },
       "trend": [
@@ -8558,10 +8558,10 @@
       "totalIn": 2308,
       "totalOut": 2308,
       "currentStock": 0,
-      "dailyRate": 8.6,
-      "monthlyRate": 257,
+      "dailyRate": 8.5,
+      "monthlyRate": 256,
       "daysLeft": 0,
-      "reorderQty": 386,
+      "reorderQty": 385,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8664,10 +8664,10 @@
       "totalIn": 4000,
       "totalOut": 2300,
       "currentStock": 1700,
-      "dailyRate": 8.6,
-      "monthlyRate": 257,
-      "daysLeft": 199,
-      "reorderQty": 385,
+      "dailyRate": 8.5,
+      "monthlyRate": 256,
+      "daysLeft": 200,
+      "reorderQty": 383,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8771,9 +8771,9 @@
       "totalOut": 2292,
       "currentStock": 228,
       "dailyRate": 8.5,
-      "monthlyRate": 256,
+      "monthlyRate": 255,
       "daysLeft": 27,
-      "reorderQty": 383,
+      "reorderQty": 382,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8876,10 +8876,10 @@
       "totalIn": 7164,
       "totalOut": 2220,
       "currentStock": 4944,
-      "dailyRate": 8.3,
-      "monthlyRate": 248,
-      "daysLeft": 599,
-      "reorderQty": 371,
+      "dailyRate": 8.2,
+      "monthlyRate": 247,
+      "daysLeft": 601,
+      "reorderQty": 370,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -8983,9 +8983,9 @@
       "totalOut": 2160,
       "currentStock": 360,
       "dailyRate": 8,
-      "monthlyRate": 241,
+      "monthlyRate": 240,
       "daysLeft": 45,
-      "reorderQty": 361,
+      "reorderQty": 360,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -9081,6 +9081,112 @@
       }
     },
     {
+      "name": "Air Flow 712 Mini (AF030)",
+      "cat": "Air Flow",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 2224,
+      "totalOut": 2124,
+      "currentStock": 100,
+      "dailyRate": 7.9,
+      "monthlyRate": 236,
+      "daysLeft": 13,
+      "reorderQty": 354,
+      "periods": {
+        "7": {
+          "totalOut": 100,
+          "dailyRate": 14.3,
+          "monthlyRate": 429,
+          "daysLeft": 7,
+          "reorderQty": 643
+        },
+        "30": {
+          "totalOut": 400,
+          "dailyRate": 13.3,
+          "monthlyRate": 400,
+          "daysLeft": 8,
+          "reorderQty": 600
+        },
+        "90": {
+          "totalOut": 1100,
+          "dailyRate": 12.2,
+          "monthlyRate": 367,
+          "daysLeft": 8,
+          "reorderQty": 550
+        }
+      },
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        224,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        100,
+        0,
+        0,
+        600,
+        0,
+        0,
+        100,
+        100,
+        0,
+        100,
+        0,
+        200,
+        0,
+        200,
+        100,
+        100,
+        100,
+        100
+      ],
+      "monthlyOut": [
+        0,
+        0,
+        200,
+        100,
+        0,
+        0,
+        0,
+        0,
+        500,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        224,
+        200,
+        600,
+        300,
+        400,
+        400
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 400,
+        "prev": 500
+      }
+    },
+    {
       "name": "Wheel Brush Band (DST005)",
       "cat": "Duster And Brush",
       "loc": "Jhilmil",
@@ -9089,9 +9195,9 @@
       "totalOut": 2108,
       "currentStock": 292,
       "dailyRate": 7.8,
-      "monthlyRate": 235,
+      "monthlyRate": 234,
       "daysLeft": 37,
-      "reorderQty": 353,
+      "reorderQty": 351,
       "periods": {
         "7": {
           "totalOut": 100,
@@ -9195,9 +9301,9 @@
       "totalOut": 2100,
       "currentStock": 900,
       "dailyRate": 7.8,
-      "monthlyRate": 234,
-      "daysLeft": 115,
-      "reorderQty": 351,
+      "monthlyRate": 233,
+      "daysLeft": 116,
+      "reorderQty": 350,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -9301,9 +9407,9 @@
       "totalOut": 2100,
       "currentStock": 1000,
       "dailyRate": 7.8,
-      "monthlyRate": 234,
-      "daysLeft": 128,
-      "reorderQty": 351,
+      "monthlyRate": 233,
+      "daysLeft": 129,
+      "reorderQty": 350,
       "periods": {
         "7": {
           "totalOut": 100,
@@ -9406,10 +9512,10 @@
       "totalIn": 2520,
       "totalOut": 2090,
       "currentStock": 430,
-      "dailyRate": 7.8,
-      "monthlyRate": 233,
-      "daysLeft": 55,
-      "reorderQty": 350,
+      "dailyRate": 7.7,
+      "monthlyRate": 232,
+      "daysLeft": 56,
+      "reorderQty": 348,
       "periods": {
         "7": {
           "totalOut": 180,
@@ -9513,9 +9619,9 @@
       "totalOut": 2056,
       "currentStock": 1653,
       "dailyRate": 7.6,
-      "monthlyRate": 229,
-      "daysLeft": 216,
-      "reorderQty": 344,
+      "monthlyRate": 228,
+      "daysLeft": 217,
+      "reorderQty": 343,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -9611,112 +9717,6 @@
       }
     },
     {
-      "name": "Air Flow 712 Mini (AF030)",
-      "cat": "Air Flow",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 2224,
-      "totalOut": 2024,
-      "currentStock": 200,
-      "dailyRate": 7.5,
-      "monthlyRate": 226,
-      "daysLeft": 27,
-      "reorderQty": 339,
-      "periods": {
-        "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "30": {
-          "totalOut": 300,
-          "dailyRate": 10,
-          "monthlyRate": 300,
-          "daysLeft": 20,
-          "reorderQty": 450
-        },
-        "90": {
-          "totalOut": 1000,
-          "dailyRate": 11.1,
-          "monthlyRate": 333,
-          "daysLeft": 18,
-          "reorderQty": 500
-        }
-      },
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        224,
-        0,
-        0,
-        0,
-        0,
-        100,
-        0,
-        0,
-        100,
-        0,
-        0,
-        600,
-        0,
-        0,
-        100,
-        100,
-        0,
-        100,
-        0,
-        200,
-        0,
-        200,
-        100,
-        100,
-        100,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        0,
-        200,
-        100,
-        0,
-        0,
-        0,
-        0,
-        500,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        224,
-        200,
-        600,
-        300,
-        400,
-        300
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 400,
-        "prev": 500
-      }
-    },
-    {
       "name": "32107 (G) (BD001)",
       "cat": "Beading",
       "loc": "Jhilmil",
@@ -9725,9 +9725,9 @@
       "totalOut": 2000,
       "currentStock": 0,
       "dailyRate": 7.4,
-      "monthlyRate": 223,
+      "monthlyRate": 222,
       "daysLeft": 0,
-      "reorderQty": 335,
+      "reorderQty": 333,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -9826,9 +9826,9 @@
       "totalOut": 1970,
       "currentStock": 30,
       "dailyRate": 7.3,
-      "monthlyRate": 220,
+      "monthlyRate": 219,
       "daysLeft": 4,
-      "reorderQty": 330,
+      "reorderQty": 328,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -9838,11 +9838,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 20,
-          "dailyRate": 0.7,
-          "monthlyRate": 20,
-          "daysLeft": 45,
-          "reorderQty": 30
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
         },
         "90": {
           "totalOut": 705,
@@ -9932,9 +9932,9 @@
       "totalOut": 1825,
       "currentStock": 175,
       "dailyRate": 6.8,
-      "monthlyRate": 204,
+      "monthlyRate": 203,
       "daysLeft": 26,
-      "reorderQty": 305,
+      "reorderQty": 304,
       "periods": {
         "7": {
           "totalOut": 10,
@@ -10033,9 +10033,9 @@
       "totalOut": 1810,
       "currentStock": 1610,
       "dailyRate": 6.7,
-      "monthlyRate": 202,
-      "daysLeft": 239,
-      "reorderQty": 303,
+      "monthlyRate": 201,
+      "daysLeft": 240,
+      "reorderQty": 302,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -10139,9 +10139,9 @@
       "totalOut": 1800,
       "currentStock": 0,
       "dailyRate": 6.7,
-      "monthlyRate": 201,
+      "monthlyRate": 200,
       "daysLeft": 0,
-      "reorderQty": 301,
+      "reorderQty": 300,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -10245,9 +10245,9 @@
       "totalOut": 1800,
       "currentStock": 720,
       "dailyRate": 6.7,
-      "monthlyRate": 201,
+      "monthlyRate": 200,
       "daysLeft": 108,
-      "reorderQty": 301,
+      "reorderQty": 300,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -10348,7 +10348,7 @@
       "dailyRate": 6.6,
       "monthlyRate": 197,
       "daysLeft": 67,
-      "reorderQty": 296,
+      "reorderQty": 295,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -10454,7 +10454,7 @@
       "dailyRate": 6.5,
       "monthlyRate": 196,
       "daysLeft": 46,
-      "reorderQty": 294,
+      "reorderQty": 293,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -10464,11 +10464,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 300,
-          "dailyRate": 10,
-          "monthlyRate": 300,
-          "daysLeft": 30,
-          "reorderQty": 450
+          "totalOut": 240,
+          "dailyRate": 8,
+          "monthlyRate": 240,
+          "daysLeft": 38,
+          "reorderQty": 360
         },
         "90": {
           "totalOut": 660,
@@ -10558,9 +10558,9 @@
       "totalOut": 1750,
       "currentStock": 0,
       "dailyRate": 6.5,
-      "monthlyRate": 195,
+      "monthlyRate": 194,
       "daysLeft": 0,
-      "reorderQty": 293,
+      "reorderQty": 292,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -10659,9 +10659,9 @@
       "totalOut": 1729,
       "currentStock": 271,
       "dailyRate": 6.4,
-      "monthlyRate": 193,
+      "monthlyRate": 192,
       "daysLeft": 42,
-      "reorderQty": 289,
+      "reorderQty": 288,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -10671,18 +10671,18 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 40,
-          "dailyRate": 1.3,
-          "monthlyRate": 40,
-          "daysLeft": 203,
-          "reorderQty": 60
+          "totalOut": 30,
+          "dailyRate": 1,
+          "monthlyRate": 30,
+          "daysLeft": 271,
+          "reorderQty": 45
         },
         "90": {
-          "totalOut": 438,
-          "dailyRate": 4.9,
-          "monthlyRate": 146,
-          "daysLeft": 56,
-          "reorderQty": 219
+          "totalOut": 404,
+          "dailyRate": 4.5,
+          "monthlyRate": 135,
+          "daysLeft": 60,
+          "reorderQty": 202
         }
       },
       "trend": [
@@ -10767,7 +10767,7 @@
       "dailyRate": 6.3,
       "monthlyRate": 190,
       "daysLeft": 52,
-      "reorderQty": 286,
+      "reorderQty": 285,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -10871,9 +10871,9 @@
       "totalOut": 1704,
       "currentStock": 240,
       "dailyRate": 6.3,
-      "monthlyRate": 190,
+      "monthlyRate": 189,
       "daysLeft": 38,
-      "reorderQty": 285,
+      "reorderQty": 284,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -10977,9 +10977,9 @@
       "totalOut": 1704,
       "currentStock": 5520,
       "dailyRate": 6.3,
-      "monthlyRate": 190,
-      "daysLeft": 871,
-      "reorderQty": 285,
+      "monthlyRate": 189,
+      "daysLeft": 875,
+      "reorderQty": 284,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -11078,9 +11078,9 @@
       "totalOut": 1700,
       "currentStock": 300,
       "dailyRate": 6.3,
-      "monthlyRate": 190,
-      "daysLeft": 47,
-      "reorderQty": 284,
+      "monthlyRate": 189,
+      "daysLeft": 48,
+      "reorderQty": 283,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -11090,11 +11090,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 100,
-          "dailyRate": 3.3,
-          "monthlyRate": 100,
-          "daysLeft": 90,
-          "reorderQty": 150
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
         },
         "90": {
           "totalOut": 200,
@@ -11184,9 +11184,9 @@
       "totalOut": 1700,
       "currentStock": 0,
       "dailyRate": 6.3,
-      "monthlyRate": 190,
+      "monthlyRate": 189,
       "daysLeft": 0,
-      "reorderQty": 284,
+      "reorderQty": 283,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -11285,9 +11285,9 @@
       "totalOut": 1692,
       "currentStock": 948,
       "dailyRate": 6.3,
-      "monthlyRate": 189,
+      "monthlyRate": 188,
       "daysLeft": 151,
-      "reorderQty": 283,
+      "reorderQty": 282,
       "periods": {
         "7": {
           "totalOut": 24,
@@ -11297,11 +11297,11 @@
           "reorderQty": 154
         },
         "30": {
-          "totalOut": 156,
-          "dailyRate": 5.2,
-          "monthlyRate": 156,
-          "daysLeft": 182,
-          "reorderQty": 234
+          "totalOut": 108,
+          "dailyRate": 3.6,
+          "monthlyRate": 108,
+          "daysLeft": 263,
+          "reorderQty": 162
         },
         "90": {
           "totalOut": 1116,
@@ -11391,9 +11391,9 @@
       "totalOut": 1674,
       "currentStock": 438,
       "dailyRate": 6.2,
-      "monthlyRate": 187,
-      "daysLeft": 70,
-      "reorderQty": 280,
+      "monthlyRate": 186,
+      "daysLeft": 71,
+      "reorderQty": 279,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -11496,10 +11496,10 @@
       "totalIn": 1872,
       "totalOut": 1656,
       "currentStock": 216,
-      "dailyRate": 6.2,
-      "monthlyRate": 185,
+      "dailyRate": 6.1,
+      "monthlyRate": 184,
       "daysLeft": 35,
-      "reorderQty": 277,
+      "reorderQty": 276,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -11602,10 +11602,10 @@
       "totalIn": 11494,
       "totalOut": 1574,
       "currentStock": 9920,
-      "dailyRate": 5.9,
-      "monthlyRate": 176,
-      "daysLeft": 1695,
-      "reorderQty": 263,
+      "dailyRate": 5.8,
+      "monthlyRate": 175,
+      "daysLeft": 1702,
+      "reorderQty": 262,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -11711,7 +11711,7 @@
       "dailyRate": 5.8,
       "monthlyRate": 173,
       "daysLeft": 17,
-      "reorderQty": 260,
+      "reorderQty": 259,
       "periods": {
         "7": {
           "totalOut": 100,
@@ -11815,9 +11815,9 @@
       "totalOut": 1530,
       "currentStock": 3270,
       "dailyRate": 5.7,
-      "monthlyRate": 171,
-      "daysLeft": 575,
-      "reorderQty": 256,
+      "monthlyRate": 170,
+      "daysLeft": 577,
+      "reorderQty": 255,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -11921,9 +11921,9 @@
       "totalOut": 1529,
       "currentStock": 1,
       "dailyRate": 5.7,
-      "monthlyRate": 171,
+      "monthlyRate": 170,
       "daysLeft": 0,
-      "reorderQty": 256,
+      "reorderQty": 255,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -11933,18 +11933,18 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 59,
-          "dailyRate": 2,
-          "monthlyRate": 59,
+          "totalOut": 39,
+          "dailyRate": 1.3,
+          "monthlyRate": 39,
           "daysLeft": 1,
-          "reorderQty": 89
+          "reorderQty": 59
         },
         "90": {
-          "totalOut": 389,
-          "dailyRate": 4.3,
-          "monthlyRate": 130,
+          "totalOut": 374,
+          "dailyRate": 4.2,
+          "monthlyRate": 125,
           "daysLeft": 0,
-          "reorderQty": 195
+          "reorderQty": 187
         }
       },
       "trend": [
@@ -12026,10 +12026,10 @@
       "totalIn": 1600,
       "totalOut": 1520,
       "currentStock": 80,
-      "dailyRate": 5.7,
-      "monthlyRate": 170,
+      "dailyRate": 5.6,
+      "monthlyRate": 169,
       "daysLeft": 14,
-      "reorderQty": 254,
+      "reorderQty": 253,
       "periods": {
         "7": {
           "totalOut": 40,
@@ -12133,9 +12133,9 @@
       "totalOut": 1512,
       "currentStock": 0,
       "dailyRate": 5.6,
-      "monthlyRate": 169,
+      "monthlyRate": 168,
       "daysLeft": 0,
-      "reorderQty": 253,
+      "reorderQty": 252,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -12251,11 +12251,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 50,
-          "dailyRate": 1.7,
-          "monthlyRate": 50,
-          "daysLeft": -5,
-          "reorderQty": 75
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
         },
         "90": {
           "totalOut": 293,
@@ -12345,9 +12345,9 @@
       "totalOut": 1504,
       "currentStock": 0,
       "dailyRate": 5.6,
-      "monthlyRate": 168,
+      "monthlyRate": 167,
       "daysLeft": 0,
-      "reorderQty": 252,
+      "reorderQty": 251,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -12447,8 +12447,8 @@
       "currentStock": 3900,
       "dailyRate": 5.6,
       "monthlyRate": 167,
-      "daysLeft": 699,
-      "reorderQty": 251,
+      "daysLeft": 702,
+      "reorderQty": 250,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -12554,7 +12554,7 @@
       "dailyRate": 5.6,
       "monthlyRate": 167,
       "daysLeft": 0,
-      "reorderQty": 251,
+      "reorderQty": 250,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -12660,7 +12660,7 @@
       "dailyRate": 5.6,
       "monthlyRate": 167,
       "daysLeft": 0,
-      "reorderQty": 251,
+      "reorderQty": 250,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -12751,6 +12751,112 @@
       ]
     },
     {
+      "name": "Hanging Alloy Wheel (PRF026)",
+      "cat": "Perfume",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 2098,
+      "totalOut": 1438,
+      "currentStock": 660,
+      "dailyRate": 5.3,
+      "monthlyRate": 160,
+      "daysLeft": 124,
+      "reorderQty": 240,
+      "periods": {
+        "7": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        },
+        "30": {
+          "totalOut": 168,
+          "dailyRate": 5.6,
+          "monthlyRate": 168,
+          "daysLeft": 118,
+          "reorderQty": 252
+        },
+        "90": {
+          "totalOut": 480,
+          "dailyRate": 5.3,
+          "monthlyRate": 160,
+          "daysLeft": 124,
+          "reorderQty": 240
+        }
+      },
+      "trend": [
+        0,
+        0,
+        10,
+        72,
+        120,
+        144,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        72,
+        240,
+        72,
+        60,
+        0,
+        0,
+        0,
+        36,
+        0,
+        60,
+        72,
+        0,
+        0,
+        0,
+        0,
+        168,
+        48,
+        72,
+        24,
+        0,
+        0,
+        0,
+        0,
+        168,
+        0,
+        0,
+        0
+      ],
+      "monthlyOut": [
+        0,
+        156,
+        144,
+        216,
+        156,
+        0,
+        456,
+        96,
+        60,
+        84,
+        120,
+        0,
+        98,
+        154,
+        192,
+        72,
+        372,
+        96,
+        72,
+        312,
+        0,
+        168
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 0,
+        "prev": 60
+      }
+    },
+    {
       "name": "Hand Break Cover Heavy (GK036)",
       "cat": "Gear Knob",
       "loc": "Jhilmil",
@@ -12759,7 +12865,7 @@
       "totalOut": 1425,
       "currentStock": 475,
       "dailyRate": 5.3,
-      "monthlyRate": 159,
+      "monthlyRate": 158,
       "daysLeft": 90,
       "reorderQty": 238,
       "periods": {
@@ -12857,112 +12963,6 @@
       }
     },
     {
-      "name": "Hanging Alloy Wheel (PRF026)",
-      "cat": "Perfume",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 2098,
-      "totalOut": 1414,
-      "currentStock": 684,
-      "dailyRate": 5.3,
-      "monthlyRate": 158,
-      "daysLeft": 130,
-      "reorderQty": 237,
-      "periods": {
-        "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "30": {
-          "totalOut": 168,
-          "dailyRate": 5.6,
-          "monthlyRate": 168,
-          "daysLeft": 122,
-          "reorderQty": 252
-        },
-        "90": {
-          "totalOut": 480,
-          "dailyRate": 5.3,
-          "monthlyRate": 160,
-          "daysLeft": 128,
-          "reorderQty": 240
-        }
-      },
-      "trend": [
-        0,
-        0,
-        10,
-        72,
-        120,
-        144,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        72,
-        240,
-        72,
-        60,
-        0,
-        0,
-        0,
-        36,
-        0,
-        60,
-        48,
-        0,
-        0,
-        0,
-        0,
-        168,
-        48,
-        72,
-        24,
-        0,
-        0,
-        0,
-        0,
-        168,
-        0,
-        0,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        156,
-        144,
-        216,
-        156,
-        0,
-        456,
-        96,
-        60,
-        84,
-        120,
-        0,
-        98,
-        154,
-        192,
-        72,
-        372,
-        96,
-        48,
-        312,
-        0,
-        168
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 0,
-        "prev": 60
-      }
-    },
-    {
       "name": "Lighter Indica (CL002)",
       "cat": "Cigarette Lighter",
       "loc": "Jhilmil",
@@ -12972,8 +12972,8 @@
       "currentStock": -200,
       "dailyRate": 5.2,
       "monthlyRate": 156,
-      "daysLeft": -38,
-      "reorderQty": 234,
+      "daysLeft": -39,
+      "reorderQty": 233,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -13069,6 +13069,112 @@
       }
     },
     {
+      "name": "Show Antenna Jaguar (SA015)",
+      "cat": "Show Antenna",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 2100,
+      "totalOut": 1400,
+      "currentStock": 700,
+      "dailyRate": 5.2,
+      "monthlyRate": 156,
+      "daysLeft": 135,
+      "reorderQty": 233,
+      "periods": {
+        "7": {
+          "totalOut": 100,
+          "dailyRate": 14.3,
+          "monthlyRate": 429,
+          "daysLeft": 49,
+          "reorderQty": 643
+        },
+        "30": {
+          "totalOut": 200,
+          "dailyRate": 6.7,
+          "monthlyRate": 200,
+          "daysLeft": 105,
+          "reorderQty": 300
+        },
+        "90": {
+          "totalOut": 500,
+          "dailyRate": 5.6,
+          "monthlyRate": 167,
+          "daysLeft": 126,
+          "reorderQty": 250
+        }
+      },
+      "trend": [
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        300,
+        0,
+        100,
+        0,
+        0,
+        0,
+        100,
+        0,
+        100,
+        0,
+        0,
+        100,
+        0,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        100,
+        0,
+        0,
+        0,
+        100,
+        0,
+        0,
+        100,
+        0,
+        0,
+        100
+      ],
+      "monthlyOut": [
+        0,
+        100,
+        0,
+        0,
+        100,
+        200,
+        0,
+        200,
+        200,
+        100,
+        100,
+        300,
+        300,
+        100,
+        400,
+        100,
+        200,
+        100,
+        0,
+        200,
+        100,
+        200
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 100,
+        "prev": 200
+      }
+    },
+    {
       "name": "Cd Visor (OTH004)",
       "cat": "Other",
       "loc": "A9",
@@ -13079,7 +13185,7 @@
       "dailyRate": 5.2,
       "monthlyRate": 155,
       "daysLeft": 0,
-      "reorderQty": 233,
+      "reorderQty": 232,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -13180,7 +13286,7 @@
       "dailyRate": 5.1,
       "monthlyRate": 153,
       "daysLeft": 0,
-      "reorderQty": 230,
+      "reorderQty": 229,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -13283,10 +13389,10 @@
       "totalIn": 2035,
       "totalOut": 1360,
       "currentStock": 675,
-      "dailyRate": 5.1,
-      "monthlyRate": 152,
+      "dailyRate": 5,
+      "monthlyRate": 151,
       "daysLeft": 134,
-      "reorderQty": 228,
+      "reorderQty": 227,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -13402,18 +13508,18 @@
           "reorderQty": 129
         },
         "30": {
-          "totalOut": 110,
-          "dailyRate": 3.7,
-          "monthlyRate": 110,
-          "daysLeft": 71,
-          "reorderQty": 165
+          "totalOut": 90,
+          "dailyRate": 3,
+          "monthlyRate": 90,
+          "daysLeft": 87,
+          "reorderQty": 135
         },
         "90": {
-          "totalOut": 570,
-          "dailyRate": 6.3,
-          "monthlyRate": 190,
-          "daysLeft": 41,
-          "reorderQty": 285
+          "totalOut": 480,
+          "dailyRate": 5.3,
+          "monthlyRate": 160,
+          "daysLeft": 49,
+          "reorderQty": 240
         }
       },
       "trend": [
@@ -13495,10 +13601,10 @@
       "totalIn": 1416,
       "totalOut": 1308,
       "currentStock": 108,
-      "dailyRate": 4.9,
-      "monthlyRate": 146,
+      "dailyRate": 4.8,
+      "monthlyRate": 145,
       "daysLeft": 22,
-      "reorderQty": 219,
+      "reorderQty": 218,
       "periods": {
         "7": {
           "totalOut": 12,
@@ -13602,7 +13708,7 @@
       "totalOut": 1300,
       "currentStock": 100,
       "dailyRate": 4.8,
-      "monthlyRate": 145,
+      "monthlyRate": 144,
       "daysLeft": 21,
       "reorderQty": 217,
       "periods": {
@@ -13621,11 +13727,11 @@
           "reorderQty": 600
         },
         "90": {
-          "totalOut": 600,
-          "dailyRate": 6.7,
-          "monthlyRate": 200,
-          "daysLeft": 15,
-          "reorderQty": 300
+          "totalOut": 500,
+          "dailyRate": 5.6,
+          "monthlyRate": 167,
+          "daysLeft": 18,
+          "reorderQty": 250
         }
       },
       "trend": [
@@ -13708,7 +13814,7 @@
       "totalOut": 1300,
       "currentStock": 50,
       "dailyRate": 4.8,
-      "monthlyRate": 145,
+      "monthlyRate": 144,
       "daysLeft": 10,
       "reorderQty": 217,
       "periods": {
@@ -13814,8 +13920,8 @@
       "totalOut": 1300,
       "currentStock": 1700,
       "dailyRate": 4.8,
-      "monthlyRate": 145,
-      "daysLeft": 352,
+      "monthlyRate": 144,
+      "daysLeft": 353,
       "reorderQty": 217,
       "periods": {
         "7": {
@@ -13912,112 +14018,6 @@
       }
     },
     {
-      "name": "Show Antenna Jaguar (SA015)",
-      "cat": "Show Antenna",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 2100,
-      "totalOut": 1300,
-      "currentStock": 800,
-      "dailyRate": 4.8,
-      "monthlyRate": 145,
-      "daysLeft": 166,
-      "reorderQty": 217,
-      "periods": {
-        "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "30": {
-          "totalOut": 100,
-          "dailyRate": 3.3,
-          "monthlyRate": 100,
-          "daysLeft": 240,
-          "reorderQty": 150
-        },
-        "90": {
-          "totalOut": 400,
-          "dailyRate": 4.4,
-          "monthlyRate": 133,
-          "daysLeft": 180,
-          "reorderQty": 200
-        }
-      },
-      "trend": [
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        300,
-        0,
-        100,
-        0,
-        0,
-        0,
-        100,
-        0,
-        100,
-        0,
-        0,
-        100,
-        0,
-        0,
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        100,
-        100,
-        0,
-        0,
-        0,
-        100,
-        0,
-        0,
-        100,
-        0,
-        0,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        100,
-        0,
-        0,
-        100,
-        200,
-        0,
-        200,
-        200,
-        100,
-        100,
-        300,
-        300,
-        100,
-        400,
-        100,
-        200,
-        100,
-        0,
-        200,
-        100,
-        100
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 100,
-        "prev": 200
-      }
-    },
-    {
       "name": "Show Antenna Ss-10 Black (SA018)",
       "cat": "Show Antenna",
       "loc": "Jhilmil",
@@ -14026,7 +14026,7 @@
       "totalOut": 1300,
       "currentStock": 700,
       "dailyRate": 4.8,
-      "monthlyRate": 145,
+      "monthlyRate": 144,
       "daysLeft": 145,
       "reorderQty": 217,
       "periods": {
@@ -14119,6 +14119,112 @@
       ]
     },
     {
+      "name": "Sunshade Umbrella (OTH039)",
+      "cat": "Other",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 2750,
+      "totalOut": 1270,
+      "currentStock": 1480,
+      "dailyRate": 4.7,
+      "monthlyRate": 141,
+      "daysLeft": 315,
+      "reorderQty": 212,
+      "periods": {
+        "7": {
+          "totalOut": 60,
+          "dailyRate": 8.6,
+          "monthlyRate": 257,
+          "daysLeft": 173,
+          "reorderQty": 386
+        },
+        "30": {
+          "totalOut": 260,
+          "dailyRate": 8.7,
+          "monthlyRate": 260,
+          "daysLeft": 171,
+          "reorderQty": 390
+        },
+        "90": {
+          "totalOut": 920,
+          "dailyRate": 10.2,
+          "monthlyRate": 307,
+          "daysLeft": 145,
+          "reorderQty": 460
+        }
+      },
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        50,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        200,
+        0,
+        50,
+        150,
+        0,
+        260,
+        100,
+        0,
+        0,
+        50,
+        100,
+        50,
+        50,
+        50,
+        60
+      ],
+      "monthlyOut": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        50,
+        0,
+        300,
+        560,
+        150,
+        210
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 150,
+        "prev": 0
+      }
+    },
+    {
       "name": "Non-Slip Mate Small (DM009)",
       "cat": "Dashboard Mat",
       "loc": "Jhilmil",
@@ -14127,8 +14233,8 @@
       "totalOut": 1269,
       "currentStock": 1882,
       "dailyRate": 4.7,
-      "monthlyRate": 142,
-      "daysLeft": 399,
+      "monthlyRate": 141,
+      "daysLeft": 400,
       "reorderQty": 212,
       "periods": {
         "7": {
@@ -14146,11 +14252,11 @@
           "reorderQty": 270
         },
         "90": {
-          "totalOut": 552,
-          "dailyRate": 6.1,
-          "monthlyRate": 184,
-          "daysLeft": 307,
-          "reorderQty": 276
+          "totalOut": 502,
+          "dailyRate": 5.6,
+          "monthlyRate": 167,
+          "daysLeft": 337,
+          "reorderQty": 251
         }
       },
       "trend": [
@@ -14233,9 +14339,9 @@
       "totalOut": 1260,
       "currentStock": 0,
       "dailyRate": 4.7,
-      "monthlyRate": 141,
+      "monthlyRate": 140,
       "daysLeft": 0,
-      "reorderQty": 211,
+      "reorderQty": 210,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -14334,9 +14440,9 @@
       "totalOut": 1260,
       "currentStock": 660,
       "dailyRate": 4.7,
-      "monthlyRate": 141,
+      "monthlyRate": 140,
       "daysLeft": 141,
-      "reorderQty": 211,
+      "reorderQty": 210,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -14434,10 +14540,10 @@
       "totalIn": 1328,
       "totalOut": 1253,
       "currentStock": 75,
-      "dailyRate": 4.7,
-      "monthlyRate": 140,
+      "dailyRate": 4.6,
+      "monthlyRate": 139,
       "daysLeft": 16,
-      "reorderQty": 210,
+      "reorderQty": 209,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -14447,18 +14553,18 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 90,
-          "dailyRate": 3,
-          "monthlyRate": 90,
-          "daysLeft": 25,
-          "reorderQty": 135
+          "totalOut": 70,
+          "dailyRate": 2.3,
+          "monthlyRate": 70,
+          "daysLeft": 32,
+          "reorderQty": 105
         },
         "90": {
-          "totalOut": 355,
-          "dailyRate": 3.9,
-          "monthlyRate": 118,
-          "daysLeft": 19,
-          "reorderQty": 178
+          "totalOut": 345,
+          "dailyRate": 3.8,
+          "monthlyRate": 115,
+          "daysLeft": 20,
+          "reorderQty": 173
         }
       },
       "trend": [
@@ -14543,7 +14649,7 @@
       "dailyRate": 4.6,
       "monthlyRate": 139,
       "daysLeft": 3,
-      "reorderQty": 209,
+      "reorderQty": 208,
       "periods": {
         "7": {
           "totalOut": 20,
@@ -14648,8 +14754,8 @@
       "currentStock": 5264,
       "dailyRate": 4.6,
       "monthlyRate": 137,
-      "daysLeft": 1149,
-      "reorderQty": 206,
+      "daysLeft": 1154,
+      "reorderQty": 205,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -14745,41 +14851,65 @@
       }
     },
     {
-      "name": "Sunshade Umbrella (OTH039)",
-      "cat": "Other",
+      "name": "Solar Helicoptor Square Base (SOL010)",
+      "cat": "Solar Perfume",
       "loc": "Jhilmil",
       "unit": "Pcs",
-      "totalIn": 2750,
-      "totalOut": 1210,
-      "currentStock": 1540,
+      "totalIn": 1825,
+      "totalOut": 1225,
+      "currentStock": 600,
       "dailyRate": 4.5,
-      "monthlyRate": 135,
-      "daysLeft": 342,
-      "reorderQty": 202,
+      "monthlyRate": 136,
+      "daysLeft": 132,
+      "reorderQty": 204,
       "periods": {
         "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
+          "totalOut": 400,
+          "dailyRate": 57.1,
+          "monthlyRate": 1714,
+          "daysLeft": 11,
+          "reorderQty": 2571
         },
         "30": {
-          "totalOut": 200,
-          "dailyRate": 6.7,
-          "monthlyRate": 200,
-          "daysLeft": 231,
-          "reorderQty": 300
+          "totalOut": 400,
+          "dailyRate": 13.3,
+          "monthlyRate": 400,
+          "daysLeft": 45,
+          "reorderQty": 600
         },
         "90": {
-          "totalOut": 860,
-          "dailyRate": 9.6,
-          "monthlyRate": 287,
-          "daysLeft": 161,
-          "reorderQty": 430
+          "totalOut": 400,
+          "dailyRate": 4.4,
+          "monthlyRate": 133,
+          "daysLeft": 135,
+          "reorderQty": 200
         }
       },
       "trend": [
+        20,
+        10,
+        20,
+        115,
+        0,
+        20,
+        140,
+        10,
+        10,
+        120,
+        0,
+        0,
+        100,
+        30,
+        70,
+        79,
+        0,
+        0,
+        10,
+        10,
+        10,
+        20,
+        0,
+        31,
         0,
         0,
         0,
@@ -14787,15 +14917,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        50,
         0,
         0,
         0,
@@ -14803,51 +14924,36 @@
         0,
         0,
         100,
-        0,
-        200,
-        0,
-        50,
-        150,
-        0,
-        260,
-        100,
-        0,
-        0,
-        50,
-        100,
-        50,
-        50,
-        50,
-        0
+        300
       ],
       "monthlyOut": [
         0,
+        197,
         0,
         0,
+        235,
+        340,
+        190,
+        55,
+        140,
+        40,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        145,
+        128,
+        165,
+        170,
+        230,
+        179,
         50,
+        31,
         0,
-        300,
-        560,
-        150,
-        150
+        0,
+        400
       ],
       "yoy": {
         "month": "2026-11",
-        "cur": 150,
-        "prev": 0
+        "cur": 0,
+        "prev": 140
       }
     },
     {
@@ -14858,10 +14964,10 @@
       "totalIn": 1600,
       "totalOut": 1200,
       "currentStock": 400,
-      "dailyRate": 4.5,
-      "monthlyRate": 134,
+      "dailyRate": 4.4,
+      "monthlyRate": 133,
       "daysLeft": 90,
-      "reorderQty": 201,
+      "reorderQty": 200,
       "periods": {
         "7": {
           "totalOut": 100,
@@ -14964,10 +15070,10 @@
       "totalIn": 2100,
       "totalOut": 1200,
       "currentStock": 900,
-      "dailyRate": 4.5,
-      "monthlyRate": 134,
-      "daysLeft": 202,
-      "reorderQty": 201,
+      "dailyRate": 4.4,
+      "monthlyRate": 133,
+      "daysLeft": 203,
+      "reorderQty": 200,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -15174,7 +15280,7 @@
       "dailyRate": 4.3,
       "monthlyRate": 130,
       "daysLeft": 0,
-      "reorderQty": 196,
+      "reorderQty": 195,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -15280,7 +15386,7 @@
       "dailyRate": 4.3,
       "monthlyRate": 130,
       "daysLeft": 55,
-      "reorderQty": 196,
+      "reorderQty": 195,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -15376,109 +15482,109 @@
       }
     },
     {
-      "name": "Solar Helicoptor Square Base (SOL010)",
-      "cat": "Solar Perfume",
-      "loc": "Jhilmil",
+      "name": "Steering Knob Nobleless (SK008)",
+      "cat": "Steering Knob",
+      "loc": "A9",
       "unit": "Pcs",
-      "totalIn": 1825,
-      "totalOut": 1125,
-      "currentStock": 700,
-      "dailyRate": 4.2,
-      "monthlyRate": 125,
-      "daysLeft": 167,
-      "reorderQty": 188,
+      "totalIn": 1280,
+      "totalOut": 1120,
+      "currentStock": 160,
+      "dailyRate": 4.1,
+      "monthlyRate": 124,
+      "daysLeft": 39,
+      "reorderQty": 187,
       "periods": {
         "7": {
-          "totalOut": 300,
-          "dailyRate": 42.9,
-          "monthlyRate": 1286,
-          "daysLeft": 16,
-          "reorderQty": 1929
+          "totalOut": 80,
+          "dailyRate": 11.4,
+          "monthlyRate": 343,
+          "daysLeft": 14,
+          "reorderQty": 514
         },
         "30": {
-          "totalOut": 300,
-          "dailyRate": 10,
-          "monthlyRate": 300,
-          "daysLeft": 70,
-          "reorderQty": 450
+          "totalOut": 140,
+          "dailyRate": 4.7,
+          "monthlyRate": 140,
+          "daysLeft": 34,
+          "reorderQty": 210
         },
         "90": {
-          "totalOut": 300,
-          "dailyRate": 3.3,
-          "monthlyRate": 100,
-          "daysLeft": 210,
-          "reorderQty": 150
+          "totalOut": 420,
+          "dailyRate": 4.7,
+          "monthlyRate": 140,
+          "daysLeft": 34,
+          "reorderQty": 210
         }
       },
       "trend": [
-        20,
-        10,
-        20,
-        115,
+        0,
+        0,
+        0,
+        0,
+        240,
+        0,
+        0,
+        0,
+        0,
+        240,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        0,
         0,
         20,
+        60,
+        0,
+        0,
+        60,
+        0,
+        0,
+        0,
         140,
-        10,
-        10,
-        120,
-        0,
-        0,
-        100,
-        30,
-        70,
-        79,
-        0,
-        0,
-        10,
-        10,
-        10,
+        60,
         20,
-        0,
-        31,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        100,
-        200
+        40,
+        20,
+        20,
+        20,
+        20,
+        40,
+        40
       ],
       "monthlyOut": [
         0,
-        197,
+        100,
+        180,
+        80,
+        160,
+        0,
+        160,
         0,
         0,
-        235,
-        340,
-        190,
-        55,
-        140,
-        40,
+        80,
         0,
-        145,
-        128,
-        165,
-        170,
-        230,
-        179,
-        50,
-        31,
+        80,
+        160,
         0,
+        240,
+        240,
         0,
-        300
+        100,
+        120,
+        200,
+        100,
+        120
       ],
       "yoy": {
         "month": "2026-11",
-        "cur": 0,
-        "prev": 140
+        "cur": 100,
+        "prev": 0
       }
     },
     {
@@ -15492,7 +15598,7 @@
       "dailyRate": 4.1,
       "monthlyRate": 123,
       "daysLeft": 88,
-      "reorderQty": 185,
+      "reorderQty": 184,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -15596,9 +15702,9 @@
       "totalOut": 1100,
       "currentStock": 100,
       "dailyRate": 4.1,
-      "monthlyRate": 123,
-      "daysLeft": 24,
-      "reorderQty": 184,
+      "monthlyRate": 122,
+      "daysLeft": 25,
+      "reorderQty": 183,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -15702,9 +15808,9 @@
       "totalOut": 1100,
       "currentStock": 1900,
       "dailyRate": 4.1,
-      "monthlyRate": 123,
-      "daysLeft": 465,
-      "reorderQty": 184,
+      "monthlyRate": 122,
+      "daysLeft": 466,
+      "reorderQty": 183,
       "periods": {
         "7": {
           "totalOut": 50,
@@ -15808,9 +15914,9 @@
       "totalOut": 1100,
       "currentStock": -100,
       "dailyRate": 4.1,
-      "monthlyRate": 123,
-      "daysLeft": -24,
-      "reorderQty": 184,
+      "monthlyRate": 122,
+      "daysLeft": -25,
+      "reorderQty": 183,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -15910,8 +16016,8 @@
       "currentStock": 1104,
       "dailyRate": 4,
       "monthlyRate": 120,
-      "daysLeft": 275,
-      "reorderQty": 181,
+      "daysLeft": 276,
+      "reorderQty": 180,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -15921,11 +16027,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 288,
-          "dailyRate": 9.6,
-          "monthlyRate": 288,
-          "daysLeft": 115,
-          "reorderQty": 432
+          "totalOut": 240,
+          "dailyRate": 8,
+          "monthlyRate": 240,
+          "daysLeft": 138,
+          "reorderQty": 360
         },
         "90": {
           "totalOut": 720,
@@ -16007,112 +16113,6 @@
       }
     },
     {
-      "name": "Steering Knob Nobleless (SK008)",
-      "cat": "Steering Knob",
-      "loc": "A9",
-      "unit": "Pcs",
-      "totalIn": 1280,
-      "totalOut": 1080,
-      "currentStock": 200,
-      "dailyRate": 4,
-      "monthlyRate": 120,
-      "daysLeft": 50,
-      "reorderQty": 181,
-      "periods": {
-        "7": {
-          "totalOut": 40,
-          "dailyRate": 5.7,
-          "monthlyRate": 171,
-          "daysLeft": 35,
-          "reorderQty": 257
-        },
-        "30": {
-          "totalOut": 100,
-          "dailyRate": 3.3,
-          "monthlyRate": 100,
-          "daysLeft": 60,
-          "reorderQty": 150
-        },
-        "90": {
-          "totalOut": 380,
-          "dailyRate": 4.2,
-          "monthlyRate": 127,
-          "daysLeft": 47,
-          "reorderQty": 190
-        }
-      },
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        240,
-        0,
-        0,
-        0,
-        0,
-        240,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        80,
-        0,
-        0,
-        20,
-        60,
-        0,
-        0,
-        60,
-        0,
-        0,
-        0,
-        140,
-        60,
-        20,
-        40,
-        20,
-        20,
-        20,
-        20,
-        40,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        100,
-        180,
-        80,
-        160,
-        0,
-        160,
-        0,
-        0,
-        80,
-        0,
-        80,
-        160,
-        0,
-        240,
-        240,
-        0,
-        100,
-        120,
-        200,
-        100,
-        80
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 100,
-        "prev": 0
-      }
-    },
-    {
       "name": "Tissue Box Sunvisor (OTH050)",
       "cat": "Other",
       "loc": "Jhilmil",
@@ -16121,7 +16121,7 @@
       "totalOut": 1055,
       "currentStock": 0,
       "dailyRate": 3.9,
-      "monthlyRate": 118,
+      "monthlyRate": 117,
       "daysLeft": 0,
       "reorderQty": 176,
       "periods": {
@@ -16228,8 +16228,8 @@
       "currentStock": 360,
       "dailyRate": 3.9,
       "monthlyRate": 117,
-      "daysLeft": 92,
-      "reorderQty": 176,
+      "daysLeft": 93,
+      "reorderQty": 175,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -16246,11 +16246,11 @@
           "reorderQty": 105
         },
         "90": {
-          "totalOut": 340,
-          "dailyRate": 3.8,
-          "monthlyRate": 113,
-          "daysLeft": 95,
-          "reorderQty": 170
+          "totalOut": 320,
+          "dailyRate": 3.6,
+          "monthlyRate": 107,
+          "daysLeft": 101,
+          "reorderQty": 160
         }
       },
       "trend": [
@@ -16333,7 +16333,7 @@
       "totalOut": 1000,
       "currentStock": 0,
       "dailyRate": 3.7,
-      "monthlyRate": 112,
+      "monthlyRate": 111,
       "daysLeft": 0,
       "reorderQty": 167,
       "periods": {
@@ -16557,11 +16557,11 @@
           "reorderQty": 193
         },
         "30": {
-          "totalOut": 140,
-          "dailyRate": 4.7,
-          "monthlyRate": 140,
-          "daysLeft": 64,
-          "reorderQty": 210
+          "totalOut": 120,
+          "dailyRate": 4,
+          "monthlyRate": 120,
+          "daysLeft": 75,
+          "reorderQty": 180
         },
         "90": {
           "totalOut": 320,
@@ -16651,7 +16651,7 @@
       "totalOut": 994,
       "currentStock": 106,
       "dailyRate": 3.7,
-      "monthlyRate": 111,
+      "monthlyRate": 110,
       "daysLeft": 29,
       "reorderQty": 166,
       "periods": {
@@ -16759,7 +16759,7 @@
       "dailyRate": 3.7,
       "monthlyRate": 110,
       "daysLeft": 28,
-      "reorderQty": 165,
+      "reorderQty": 164,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -16769,11 +16769,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 30,
-          "dailyRate": 1,
-          "monthlyRate": 30,
-          "daysLeft": 103,
-          "reorderQty": 45
+          "totalOut": 20,
+          "dailyRate": 0.7,
+          "monthlyRate": 20,
+          "daysLeft": 155,
+          "reorderQty": 30
         },
         "90": {
           "totalOut": 116,
@@ -16864,8 +16864,8 @@
       "currentStock": 220,
       "dailyRate": 3.6,
       "monthlyRate": 109,
-      "daysLeft": 60,
-      "reorderQty": 164,
+      "daysLeft": 61,
+      "reorderQty": 163,
       "periods": {
         "7": {
           "totalOut": 10,
@@ -16971,7 +16971,7 @@
       "dailyRate": 3.5,
       "monthlyRate": 106,
       "daysLeft": 0,
-      "reorderQty": 159,
+      "reorderQty": 158,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -17076,7 +17076,7 @@
       "currentStock": 1697,
       "dailyRate": 3.5,
       "monthlyRate": 104,
-      "daysLeft": 488,
+      "daysLeft": 490,
       "reorderQty": 156,
       "periods": {
         "7": {
@@ -17087,11 +17087,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 90,
-          "dailyRate": 3,
-          "monthlyRate": 90,
-          "daysLeft": 566,
-          "reorderQty": 135
+          "totalOut": 70,
+          "dailyRate": 2.3,
+          "monthlyRate": 70,
+          "daysLeft": 727,
+          "reorderQty": 105
         },
         "90": {
           "totalOut": 330,
@@ -17180,10 +17180,10 @@
       "totalIn": 1260,
       "totalOut": 930,
       "currentStock": 330,
-      "dailyRate": 3.5,
-      "monthlyRate": 104,
-      "daysLeft": 95,
-      "reorderQty": 156,
+      "dailyRate": 3.4,
+      "monthlyRate": 103,
+      "daysLeft": 96,
+      "reorderQty": 155,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -17288,8 +17288,8 @@
       "currentStock": 162,
       "dailyRate": 3.4,
       "monthlyRate": 102,
-      "daysLeft": 47,
-      "reorderQty": 154,
+      "daysLeft": 48,
+      "reorderQty": 153,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -17392,9 +17392,9 @@
       "totalIn": 1724,
       "totalOut": 904,
       "currentStock": 820,
-      "dailyRate": 3.4,
-      "monthlyRate": 101,
-      "daysLeft": 244,
+      "dailyRate": 3.3,
+      "monthlyRate": 100,
+      "daysLeft": 245,
       "reorderQty": 151,
       "periods": {
         "7": {
@@ -17486,6 +17486,107 @@
       ]
     },
     {
+      "name": "Mini Brush Dabbi (DST015)",
+      "cat": "Duster And Brush",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 3000,
+      "totalOut": 904,
+      "currentStock": 2096,
+      "dailyRate": 3.3,
+      "monthlyRate": 100,
+      "daysLeft": 626,
+      "reorderQty": 151,
+      "periods": {
+        "7": {
+          "totalOut": 100,
+          "dailyRate": 14.3,
+          "monthlyRate": 429,
+          "daysLeft": 147,
+          "reorderQty": 643
+        },
+        "30": {
+          "totalOut": 459,
+          "dailyRate": 15.3,
+          "monthlyRate": 459,
+          "daysLeft": 137,
+          "reorderQty": 689
+        },
+        "90": {
+          "totalOut": 459,
+          "dailyRate": 5.1,
+          "monthlyRate": 153,
+          "daysLeft": 411,
+          "reorderQty": 229
+        }
+      },
+      "trend": [
+        445,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        259,
+        0,
+        100
+      ],
+      "monthlyOut": [
+        0,
+        800,
+        0,
+        0,
+        1000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        445,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        459
+      ]
+    },
+    {
       "name": "Catch Guard Pvc Transparent (DG021)",
       "cat": "Door Guard",
       "loc": "Jhilmil",
@@ -17496,7 +17597,7 @@
       "dailyRate": 3.3,
       "monthlyRate": 100,
       "daysLeft": 47,
-      "reorderQty": 151,
+      "reorderQty": 150,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -17602,7 +17703,7 @@
       "dailyRate": 3.3,
       "monthlyRate": 100,
       "daysLeft": 0,
-      "reorderQty": 151,
+      "reorderQty": 150,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -17707,8 +17808,8 @@
       "currentStock": 780,
       "dailyRate": 3.3,
       "monthlyRate": 100,
-      "daysLeft": 233,
-      "reorderQty": 151,
+      "daysLeft": 234,
+      "reorderQty": 150,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -17812,7 +17913,7 @@
       "totalOut": 885,
       "currentStock": 0,
       "dailyRate": 3.3,
-      "monthlyRate": 99,
+      "monthlyRate": 98,
       "daysLeft": 0,
       "reorderQty": 148,
       "periods": {
@@ -17915,7 +18016,7 @@
       "dailyRate": 3.3,
       "monthlyRate": 98,
       "daysLeft": 21,
-      "reorderQty": 148,
+      "reorderQty": 147,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -18020,7 +18121,7 @@
       "currentStock": 811,
       "dailyRate": 3.2,
       "monthlyRate": 95,
-      "daysLeft": 255,
+      "daysLeft": 256,
       "reorderQty": 143,
       "periods": {
         "7": {
@@ -18125,9 +18226,9 @@
       "totalOut": 840,
       "currentStock": 0,
       "dailyRate": 3.1,
-      "monthlyRate": 94,
+      "monthlyRate": 93,
       "daysLeft": 0,
-      "reorderQty": 141,
+      "reorderQty": 140,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -18233,7 +18334,7 @@
       "dailyRate": 3.1,
       "monthlyRate": 92,
       "daysLeft": -12,
-      "reorderQty": 139,
+      "reorderQty": 138,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -18243,11 +18344,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 48,
-          "dailyRate": 1.6,
-          "monthlyRate": 48,
-          "daysLeft": -22,
-          "reorderQty": 72
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
         },
         "90": {
           "totalOut": 348,
@@ -18339,7 +18440,7 @@
       "dailyRate": 3,
       "monthlyRate": 91,
       "daysLeft": 16,
-      "reorderQty": 137,
+      "reorderQty": 136,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -18435,107 +18536,6 @@
       }
     },
     {
-      "name": "Mini Brush Dabbi (DST015)",
-      "cat": "Duster And Brush",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 3000,
-      "totalOut": 804,
-      "currentStock": 2196,
-      "dailyRate": 3,
-      "monthlyRate": 90,
-      "daysLeft": 735,
-      "reorderQty": 134,
-      "periods": {
-        "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "30": {
-          "totalOut": 359,
-          "dailyRate": 12,
-          "monthlyRate": 359,
-          "daysLeft": 184,
-          "reorderQty": 539
-        },
-        "90": {
-          "totalOut": 359,
-          "dailyRate": 4,
-          "monthlyRate": 120,
-          "daysLeft": 551,
-          "reorderQty": 180
-        }
-      },
-      "trend": [
-        445,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        100,
-        259,
-        0,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        800,
-        0,
-        0,
-        1000,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        445,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        359
-      ]
-    },
-    {
       "name": "Gear Knob Skull (GK004)",
       "cat": "Gear Knob",
       "loc": "Jhilmil",
@@ -18544,8 +18544,8 @@
       "totalOut": 804,
       "currentStock": 571,
       "dailyRate": 3,
-      "monthlyRate": 90,
-      "daysLeft": 191,
+      "monthlyRate": 89,
+      "daysLeft": 192,
       "reorderQty": 134,
       "periods": {
         "7": {
@@ -18652,7 +18652,7 @@
       "dailyRate": 3,
       "monthlyRate": 89,
       "daysLeft": 0,
-      "reorderQty": 134,
+      "reorderQty": 133,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -18753,7 +18753,7 @@
       "dailyRate": 3,
       "monthlyRate": 89,
       "daysLeft": 0,
-      "reorderQty": 134,
+      "reorderQty": 133,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -18859,7 +18859,7 @@
       "dailyRate": 3,
       "monthlyRate": 89,
       "daysLeft": 0,
-      "reorderQty": 134,
+      "reorderQty": 133,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -18960,7 +18960,7 @@
       "dailyRate": 3,
       "monthlyRate": 89,
       "daysLeft": 0,
-      "reorderQty": 134,
+      "reorderQty": 133,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -19061,7 +19061,7 @@
       "dailyRate": 3,
       "monthlyRate": 89,
       "daysLeft": 57,
-      "reorderQty": 134,
+      "reorderQty": 133,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -19258,6 +19258,112 @@
       ]
     },
     {
+      "name": "Steering Knob Blacksuit (SK004)",
+      "cat": "Steering Knob",
+      "loc": "A9",
+      "unit": "Pcs",
+      "totalIn": 1000,
+      "totalOut": 790,
+      "currentStock": 210,
+      "dailyRate": 2.9,
+      "monthlyRate": 88,
+      "daysLeft": 72,
+      "reorderQty": 132,
+      "periods": {
+        "7": {
+          "totalOut": 120,
+          "dailyRate": 17.1,
+          "monthlyRate": 514,
+          "daysLeft": 12,
+          "reorderQty": 771
+        },
+        "30": {
+          "totalOut": 210,
+          "dailyRate": 7,
+          "monthlyRate": 210,
+          "daysLeft": 30,
+          "reorderQty": 315
+        },
+        "90": {
+          "totalOut": 370,
+          "dailyRate": 4.1,
+          "monthlyRate": 123,
+          "daysLeft": 51,
+          "reorderQty": 185
+        }
+      },
+      "trend": [
+        0,
+        20,
+        0,
+        80,
+        0,
+        0,
+        0,
+        0,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        80,
+        20,
+        0,
+        80,
+        80,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        160,
+        0,
+        0,
+        20,
+        0,
+        70,
+        40,
+        80
+      ],
+      "monthlyOut": [
+        0,
+        80,
+        80,
+        0,
+        0,
+        0,
+        0,
+        80,
+        0,
+        240,
+        80,
+        80,
+        0,
+        100,
+        0,
+        60,
+        0,
+        180,
+        80,
+        0,
+        180,
+        190
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 180,
+        "prev": 0
+      }
+    },
+    {
       "name": "Steering Knob Cartalk Beige (SK021)",
       "cat": "Steering Knob",
       "loc": "A9",
@@ -19268,7 +19374,7 @@
       "dailyRate": 2.9,
       "monthlyRate": 86,
       "daysLeft": 147,
-      "reorderQty": 129,
+      "reorderQty": 128,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -19479,8 +19585,8 @@
       "currentStock": 585,
       "dailyRate": 2.7,
       "monthlyRate": 82,
-      "daysLeft": 214,
-      "reorderQty": 123,
+      "daysLeft": 215,
+      "reorderQty": 122,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -19691,7 +19797,7 @@
       "currentStock": 540,
       "dailyRate": 2.7,
       "monthlyRate": 81,
-      "daysLeft": 199,
+      "daysLeft": 200,
       "reorderQty": 122,
       "periods": {
         "7": {
@@ -19709,11 +19815,11 @@
           "reorderQty": 90
         },
         "90": {
-          "totalOut": 120,
-          "dailyRate": 1.3,
-          "monthlyRate": 40,
-          "daysLeft": 405,
-          "reorderQty": 60
+          "totalOut": 90,
+          "dailyRate": 1,
+          "monthlyRate": 30,
+          "daysLeft": 540,
+          "reorderQty": 45
         }
       },
       "trend": [
@@ -19894,112 +20000,6 @@
       }
     },
     {
-      "name": "Steering Knob Blacksuit (SK004)",
-      "cat": "Steering Knob",
-      "loc": "A9",
-      "unit": "Pcs",
-      "totalIn": 1000,
-      "totalOut": 710,
-      "currentStock": 290,
-      "dailyRate": 2.6,
-      "monthlyRate": 79,
-      "daysLeft": 110,
-      "reorderQty": 119,
-      "periods": {
-        "7": {
-          "totalOut": 40,
-          "dailyRate": 5.7,
-          "monthlyRate": 171,
-          "daysLeft": 51,
-          "reorderQty": 257
-        },
-        "30": {
-          "totalOut": 130,
-          "dailyRate": 4.3,
-          "monthlyRate": 130,
-          "daysLeft": 67,
-          "reorderQty": 195
-        },
-        "90": {
-          "totalOut": 290,
-          "dailyRate": 3.2,
-          "monthlyRate": 97,
-          "daysLeft": 90,
-          "reorderQty": 145
-        }
-      },
-      "trend": [
-        0,
-        20,
-        0,
-        80,
-        0,
-        0,
-        0,
-        0,
-        60,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        80,
-        20,
-        0,
-        80,
-        80,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        160,
-        0,
-        0,
-        20,
-        0,
-        70,
-        40,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        80,
-        80,
-        0,
-        0,
-        0,
-        0,
-        80,
-        0,
-        240,
-        80,
-        80,
-        0,
-        100,
-        0,
-        60,
-        0,
-        180,
-        80,
-        0,
-        180,
-        110
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 180,
-        "prev": 0
-      }
-    },
-    {
       "name": "Hanging Football (PRF007)",
       "cat": "Perfume",
       "loc": "Jhilmil",
@@ -20009,7 +20009,7 @@
       "currentStock": 540,
       "dailyRate": 2.5,
       "monthlyRate": 75,
-      "daysLeft": 216,
+      "daysLeft": 217,
       "reorderQty": 112,
       "periods": {
         "7": {
@@ -20115,8 +20115,8 @@
       "currentStock": 1028,
       "dailyRate": 2.5,
       "monthlyRate": 74,
-      "daysLeft": 415,
-      "reorderQty": 112,
+      "daysLeft": 416,
+      "reorderQty": 111,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -20219,9 +20219,9 @@
       "totalIn": 1170,
       "totalOut": 660,
       "currentStock": 510,
-      "dailyRate": 2.5,
-      "monthlyRate": 74,
-      "daysLeft": 208,
+      "dailyRate": 2.4,
+      "monthlyRate": 73,
+      "daysLeft": 209,
       "reorderQty": 110,
       "periods": {
         "7": {
@@ -20327,8 +20327,8 @@
       "currentStock": 250,
       "dailyRate": 2.4,
       "monthlyRate": 72,
-      "daysLeft": 103,
-      "reorderQty": 109,
+      "daysLeft": 104,
+      "reorderQty": 108,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -20534,7 +20534,7 @@
       "currentStock": 504,
       "dailyRate": 2.4,
       "monthlyRate": 72,
-      "daysLeft": 210,
+      "daysLeft": 211,
       "reorderQty": 108,
       "periods": {
         "7": {
@@ -20545,11 +20545,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 36,
-          "dailyRate": 1.2,
-          "monthlyRate": 36,
-          "daysLeft": 420,
-          "reorderQty": 54
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
         },
         "90": {
           "totalOut": 108,
@@ -20640,7 +20640,7 @@
       "currentStock": 253,
       "dailyRate": 2.3,
       "monthlyRate": 70,
-      "daysLeft": 108,
+      "daysLeft": 109,
       "reorderQty": 105,
       "periods": {
         "7": {
@@ -20740,7 +20740,7 @@
       "totalOut": 616,
       "currentStock": 464,
       "dailyRate": 2.3,
-      "monthlyRate": 69,
+      "monthlyRate": 68,
       "daysLeft": 203,
       "reorderQty": 103,
       "periods": {
@@ -21160,7 +21160,7 @@
       "currentStock": 110,
       "dailyRate": 2.2,
       "monthlyRate": 67,
-      "daysLeft": 49,
+      "daysLeft": 50,
       "reorderQty": 100,
       "periods": {
         "7": {
@@ -21266,7 +21266,7 @@
       "currentStock": 600,
       "dailyRate": 2.2,
       "monthlyRate": 67,
-      "daysLeft": 269,
+      "daysLeft": 270,
       "reorderQty": 100,
       "periods": {
         "7": {
@@ -21367,7 +21367,7 @@
       "currentStock": 780,
       "dailyRate": 2.2,
       "monthlyRate": 67,
-      "daysLeft": 350,
+      "daysLeft": 351,
       "reorderQty": 100,
       "periods": {
         "7": {
@@ -21469,7 +21469,7 @@
       "dailyRate": 2.2,
       "monthlyRate": 66,
       "daysLeft": 5,
-      "reorderQty": 99,
+      "reorderQty": 98,
       "periods": {
         "7": {
           "totalOut": 40,
@@ -21575,7 +21575,7 @@
       "dailyRate": 2.2,
       "monthlyRate": 65,
       "daysLeft": 113,
-      "reorderQty": 98,
+      "reorderQty": 97,
       "periods": {
         "7": {
           "totalOut": 10,
@@ -21585,11 +21585,11 @@
           "reorderQty": 64
         },
         "30": {
-          "totalOut": 70,
-          "dailyRate": 2.3,
-          "monthlyRate": 70,
-          "daysLeft": 105,
-          "reorderQty": 105
+          "totalOut": 60,
+          "dailyRate": 2,
+          "monthlyRate": 60,
+          "daysLeft": 123,
+          "reorderQty": 90
         },
         "90": {
           "totalOut": 235,
@@ -21786,7 +21786,7 @@
       "currentStock": 350,
       "dailyRate": 2,
       "monthlyRate": 61,
-      "daysLeft": 171,
+      "daysLeft": 172,
       "reorderQty": 92,
       "periods": {
         "7": {
@@ -21892,8 +21892,8 @@
       "currentStock": 147,
       "dailyRate": 1.9,
       "monthlyRate": 58,
-      "daysLeft": 76,
-      "reorderQty": 87,
+      "daysLeft": 77,
+      "reorderQty": 86,
       "periods": {
         "7": {
           "totalOut": 15,
@@ -21997,7 +21997,7 @@
       "totalOut": 516,
       "currentStock": -16,
       "dailyRate": 1.9,
-      "monthlyRate": 58,
+      "monthlyRate": 57,
       "daysLeft": -8,
       "reorderQty": 86,
       "periods": {
@@ -22205,7 +22205,7 @@
       "currentStock": 612,
       "dailyRate": 1.9,
       "monthlyRate": 56,
-      "daysLeft": 327,
+      "daysLeft": 328,
       "reorderQty": 84,
       "periods": {
         "7": {
@@ -22312,7 +22312,7 @@
       "dailyRate": 1.9,
       "monthlyRate": 56,
       "daysLeft": 0,
-      "reorderQty": 84,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -22413,7 +22413,7 @@
       "dailyRate": 1.9,
       "monthlyRate": 56,
       "daysLeft": 0,
-      "reorderQty": 84,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -22513,8 +22513,8 @@
       "currentStock": 1300,
       "dailyRate": 1.9,
       "monthlyRate": 56,
-      "daysLeft": 699,
-      "reorderQty": 84,
+      "daysLeft": 702,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 100,
@@ -22620,7 +22620,7 @@
       "dailyRate": 1.9,
       "monthlyRate": 56,
       "daysLeft": 0,
-      "reorderQty": 84,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -22720,8 +22720,8 @@
       "currentStock": 700,
       "dailyRate": 1.9,
       "monthlyRate": 56,
-      "daysLeft": 377,
-      "reorderQty": 84,
+      "daysLeft": 378,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -22822,7 +22822,7 @@
       "dailyRate": 1.9,
       "monthlyRate": 56,
       "daysLeft": 0,
-      "reorderQty": 84,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -22923,7 +22923,7 @@
       "dailyRate": 1.9,
       "monthlyRate": 56,
       "daysLeft": 0,
-      "reorderQty": 84,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -23024,7 +23024,7 @@
       "dailyRate": 1.9,
       "monthlyRate": 56,
       "daysLeft": 27,
-      "reorderQty": 84,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 10,
@@ -23129,8 +23129,8 @@
       "currentStock": 300,
       "dailyRate": 1.9,
       "monthlyRate": 56,
-      "daysLeft": 161,
-      "reorderQty": 84,
+      "daysLeft": 162,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 20,
@@ -23236,7 +23236,7 @@
       "dailyRate": 1.9,
       "monthlyRate": 56,
       "daysLeft": 0,
-      "reorderQty": 84,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -23337,7 +23337,7 @@
       "dailyRate": 1.9,
       "monthlyRate": 56,
       "daysLeft": 0,
-      "reorderQty": 84,
+      "reorderQty": 83,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -23437,8 +23437,8 @@
       "currentStock": 130,
       "dailyRate": 1.7,
       "monthlyRate": 52,
-      "daysLeft": 74,
-      "reorderQty": 79,
+      "daysLeft": 75,
+      "reorderQty": 78,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -23543,7 +23543,7 @@
       "currentStock": 315,
       "dailyRate": 1.7,
       "monthlyRate": 52,
-      "daysLeft": 182,
+      "daysLeft": 183,
       "reorderQty": 78,
       "periods": {
         "7": {
@@ -23750,7 +23750,7 @@
       "currentStock": 580,
       "dailyRate": 1.7,
       "monthlyRate": 50,
-      "daysLeft": 347,
+      "daysLeft": 348,
       "reorderQty": 75,
       "periods": {
         "7": {
@@ -23867,11 +23867,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 30,
-          "dailyRate": 1,
-          "monthlyRate": 30,
-          "daysLeft": 200,
-          "reorderQty": 45
+          "totalOut": 20,
+          "dailyRate": 0.7,
+          "monthlyRate": 20,
+          "daysLeft": 300,
+          "reorderQty": 30
         },
         "90": {
           "totalOut": 50,
@@ -23953,6 +23953,112 @@
       }
     },
     {
+      "name": "Steering Wheel Normal (SW001)",
+      "cat": "Steering Wheel",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 521,
+      "totalOut": 447,
+      "currentStock": 74,
+      "dailyRate": 1.7,
+      "monthlyRate": 50,
+      "daysLeft": 45,
+      "reorderQty": 75,
+      "periods": {
+        "7": {
+          "totalOut": 60,
+          "dailyRate": 8.6,
+          "monthlyRate": 257,
+          "daysLeft": 9,
+          "reorderQty": 386
+        },
+        "30": {
+          "totalOut": 102,
+          "dailyRate": 3.4,
+          "monthlyRate": 102,
+          "daysLeft": 22,
+          "reorderQty": 153
+        },
+        "90": {
+          "totalOut": 395,
+          "dailyRate": 4.4,
+          "monthlyRate": 132,
+          "daysLeft": 17,
+          "reorderQty": 198
+        }
+      },
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        8,
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        10,
+        0,
+        6,
+        51,
+        20,
+        40,
+        20,
+        22,
+        5,
+        0,
+        30,
+        105,
+        22,
+        0,
+        20,
+        60
+      ],
+      "monthlyOut": [
+        0,
+        6,
+        12,
+        0,
+        8,
+        0,
+        5,
+        21,
+        80,
+        114,
+        16,
+        0,
+        20,
+        0,
+        0,
+        13,
+        7,
+        0,
+        44,
+        119,
+        162,
+        102
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 162,
+        "prev": 80
+      }
+    },
+    {
       "name": "Ash Tray Bmw Big (AT002)",
       "cat": "Ash Tray",
       "loc": "Jhilmil",
@@ -23960,9 +24066,9 @@
       "totalIn": 745,
       "totalOut": 445,
       "currentStock": 300,
-      "dailyRate": 1.7,
-      "monthlyRate": 50,
-      "daysLeft": 181,
+      "dailyRate": 1.6,
+      "monthlyRate": 49,
+      "daysLeft": 182,
       "reorderQty": 74,
       "periods": {
         "7": {
@@ -24280,7 +24386,7 @@
       "currentStock": 60,
       "dailyRate": 1.6,
       "monthlyRate": 47,
-      "daysLeft": 38,
+      "daysLeft": 39,
       "reorderQty": 70,
       "periods": {
         "7": {
@@ -24482,7 +24588,7 @@
       "currentStock": 240,
       "dailyRate": 1.5,
       "monthlyRate": 45,
-      "daysLeft": 159,
+      "daysLeft": 160,
       "reorderQty": 68,
       "periods": {
         "7": {
@@ -24688,7 +24794,7 @@
       "totalOut": 400,
       "currentStock": 0,
       "dailyRate": 1.5,
-      "monthlyRate": 45,
+      "monthlyRate": 44,
       "daysLeft": 0,
       "reorderQty": 67,
       "periods": {
@@ -24789,7 +24895,7 @@
       "totalOut": 400,
       "currentStock": -100,
       "dailyRate": 1.5,
-      "monthlyRate": 45,
+      "monthlyRate": 44,
       "daysLeft": -67,
       "reorderQty": 67,
       "periods": {
@@ -24890,8 +24996,8 @@
       "totalOut": 400,
       "currentStock": 600,
       "dailyRate": 1.5,
-      "monthlyRate": 45,
-      "daysLeft": 404,
+      "monthlyRate": 44,
+      "daysLeft": 405,
       "reorderQty": 67,
       "periods": {
         "7": {
@@ -24996,8 +25102,8 @@
       "totalOut": 400,
       "currentStock": 100,
       "dailyRate": 1.5,
-      "monthlyRate": 45,
-      "daysLeft": 67,
+      "monthlyRate": 44,
+      "daysLeft": 68,
       "reorderQty": 67,
       "periods": {
         "7": {
@@ -25097,8 +25203,8 @@
       "totalOut": 400,
       "currentStock": 900,
       "dailyRate": 1.5,
-      "monthlyRate": 45,
-      "daysLeft": 605,
+      "monthlyRate": 44,
+      "daysLeft": 608,
       "reorderQty": 67,
       "periods": {
         "7": {
@@ -25203,7 +25309,7 @@
       "totalOut": 400,
       "currentStock": 0,
       "dailyRate": 1.5,
-      "monthlyRate": 45,
+      "monthlyRate": 44,
       "daysLeft": 0,
       "reorderQty": 67,
       "periods": {
@@ -25301,112 +25407,6 @@
       }
     },
     {
-      "name": "Steering Wheel Normal (SW001)",
-      "cat": "Steering Wheel",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 521,
-      "totalOut": 397,
-      "currentStock": 124,
-      "dailyRate": 1.5,
-      "monthlyRate": 44,
-      "daysLeft": 84,
-      "reorderQty": 66,
-      "periods": {
-        "7": {
-          "totalOut": 10,
-          "dailyRate": 1.4,
-          "monthlyRate": 43,
-          "daysLeft": 87,
-          "reorderQty": 64
-        },
-        "30": {
-          "totalOut": 62,
-          "dailyRate": 2.1,
-          "monthlyRate": 62,
-          "daysLeft": 60,
-          "reorderQty": 93
-        },
-        "90": {
-          "totalOut": 345,
-          "dailyRate": 3.8,
-          "monthlyRate": 115,
-          "daysLeft": 32,
-          "reorderQty": 173
-        }
-      },
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
-        0,
-        0,
-        8,
-        0,
-        0,
-        7,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        16,
-        10,
-        0,
-        6,
-        51,
-        20,
-        40,
-        20,
-        22,
-        5,
-        0,
-        30,
-        105,
-        22,
-        0,
-        20,
-        10
-      ],
-      "monthlyOut": [
-        0,
-        6,
-        12,
-        0,
-        8,
-        0,
-        5,
-        21,
-        80,
-        114,
-        16,
-        0,
-        20,
-        0,
-        0,
-        13,
-        7,
-        0,
-        44,
-        119,
-        162,
-        52
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 162,
-        "prev": 80
-      }
-    },
-    {
       "name": "Solar Jet Small (SOL022)",
       "cat": "Solar Perfume",
       "loc": "Jhilmil",
@@ -25417,7 +25417,7 @@
       "dailyRate": 1.5,
       "monthlyRate": 44,
       "daysLeft": 0,
-      "reorderQty": 66,
+      "reorderQty": 65,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -25729,8 +25729,8 @@
       "currentStock": 530,
       "dailyRate": 1.4,
       "monthlyRate": 42,
-      "daysLeft": 375,
-      "reorderQty": 64,
+      "daysLeft": 377,
+      "reorderQty": 63,
       "periods": {
         "7": {
           "totalOut": 10,
@@ -25836,7 +25836,7 @@
       "dailyRate": 1.4,
       "monthlyRate": 42,
       "daysLeft": 53,
-      "reorderQty": 63,
+      "reorderQty": 62,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -25941,7 +25941,7 @@
       "currentStock": 624,
       "dailyRate": 1.4,
       "monthlyRate": 41,
-      "daysLeft": 451,
+      "daysLeft": 453,
       "reorderQty": 62,
       "periods": {
         "7": {
@@ -26035,112 +26035,6 @@
         "month": "2026-11",
         "cur": 0,
         "prev": 36
-      }
-    },
-    {
-      "name": "Back Rest Vibrator (OTH003)",
-      "cat": "Other",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 460,
-      "totalOut": 362,
-      "currentStock": 98,
-      "dailyRate": 1.3,
-      "monthlyRate": 40,
-      "daysLeft": 73,
-      "reorderQty": 61,
-      "periods": {
-        "7": {
-          "totalOut": 5,
-          "dailyRate": 0.7,
-          "monthlyRate": 21,
-          "daysLeft": 137,
-          "reorderQty": 32
-        },
-        "30": {
-          "totalOut": 18,
-          "dailyRate": 0.6,
-          "monthlyRate": 18,
-          "daysLeft": 163,
-          "reorderQty": 27
-        },
-        "90": {
-          "totalOut": 79,
-          "dailyRate": 0.9,
-          "monthlyRate": 26,
-          "daysLeft": 112,
-          "reorderQty": 40
-        }
-      },
-      "trend": [
-        0,
-        7,
-        10,
-        0,
-        0,
-        0,
-        10,
-        0,
-        25,
-        0,
-        0,
-        20,
-        40,
-        9,
-        0,
-        66,
-        6,
-        0,
-        50,
-        0,
-        36,
-        0,
-        4,
-        0,
-        0,
-        0,
-        21,
-        10,
-        0,
-        10,
-        12,
-        8,
-        0,
-        0,
-        5,
-        0,
-        0,
-        8,
-        5
-      ],
-      "monthlyOut": [
-        0,
-        56,
-        76,
-        117,
-        19,
-        59,
-        33,
-        41,
-        47,
-        7,
-        23,
-        25,
-        10,
-        17,
-        35,
-        60,
-        81,
-        86,
-        9,
-        40,
-        21,
-        13
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 21,
-        "prev": 47
       }
     },
     {
@@ -26259,7 +26153,7 @@
       "currentStock": 140,
       "dailyRate": 1.3,
       "monthlyRate": 40,
-      "daysLeft": 104,
+      "daysLeft": 105,
       "reorderQty": 60,
       "periods": {
         "7": {
@@ -26365,7 +26259,7 @@
       "currentStock": 360,
       "dailyRate": 1.3,
       "monthlyRate": 40,
-      "daysLeft": 269,
+      "daysLeft": 270,
       "reorderQty": 60,
       "periods": {
         "7": {
@@ -26572,7 +26466,7 @@
       "currentStock": 1284,
       "dailyRate": 1.3,
       "monthlyRate": 40,
-      "daysLeft": 959,
+      "daysLeft": 963,
       "reorderQty": 60,
       "periods": {
         "7": {
@@ -26669,109 +26563,109 @@
       }
     },
     {
-      "name": "Steering Wheel D-Shape (SW003)",
-      "cat": "Steering Wheel",
+      "name": "Back Rest Vibrator (OTH003)",
+      "cat": "Other",
       "loc": "Jhilmil",
       "unit": "Pcs",
-      "totalIn": 356,
-      "totalOut": 356,
-      "currentStock": 0,
+      "totalIn": 460,
+      "totalOut": 358,
+      "currentStock": 102,
       "dailyRate": 1.3,
       "monthlyRate": 40,
-      "daysLeft": 0,
+      "daysLeft": 77,
       "reorderQty": 60,
       "periods": {
         "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
+          "totalOut": 5,
+          "dailyRate": 0.7,
+          "monthlyRate": 21,
+          "daysLeft": 143,
+          "reorderQty": 32
         },
         "30": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
+          "totalOut": 18,
+          "dailyRate": 0.6,
+          "monthlyRate": 18,
+          "daysLeft": 170,
+          "reorderQty": 27
         },
         "90": {
-          "totalOut": 67,
-          "dailyRate": 0.7,
-          "monthlyRate": 22,
-          "daysLeft": 0,
-          "reorderQty": 34
+          "totalOut": 79,
+          "dailyRate": 0.9,
+          "monthlyRate": 26,
+          "daysLeft": 116,
+          "reorderQty": 40
         }
       },
       "trend": [
-        66,
-        30,
         0,
-        21,
-        8,
-        29,
-        0,
-        24,
-        0,
-        0,
-        11,
-        5,
+        7,
+        10,
         0,
         0,
         0,
-        22,
-        6,
+        10,
+        0,
+        25,
+        0,
         0,
         20,
-        0,
-        0,
-        0,
-        39,
-        8,
-        0,
-        3,
-        11,
-        0,
-        0,
-        0,
-        8,
-        5,
         40,
+        9,
+        0,
+        66,
+        6,
+        0,
+        50,
+        0,
+        36,
         0,
         0,
         0,
         0,
         0,
-        0
+        21,
+        10,
+        0,
+        10,
+        12,
+        8,
+        0,
+        0,
+        5,
+        0,
+        0,
+        8,
+        5
       ],
       "monthlyOut": [
         0,
+        56,
+        76,
+        117,
+        19,
+        59,
+        33,
+        41,
+        47,
         7,
-        11,
-        0,
-        66,
-        9,
-        7,
-        64,
-        55,
-        2,
-        20,
-        36,
-        114,
-        121,
-        57,
-        16,
-        28,
-        20,
-        50,
-        11,
-        53,
-        0
+        23,
+        25,
+        10,
+        17,
+        35,
+        60,
+        81,
+        86,
+        5,
+        40,
+        21,
+        13
       ],
       "yoy": {
         "month": "2026-11",
-        "cur": 53,
-        "prev": 55
+        "cur": 21,
+        "prev": 47
       }
     },
     {
@@ -26783,7 +26677,7 @@
       "totalOut": 355,
       "currentStock": 125,
       "dailyRate": 1.3,
-      "monthlyRate": 40,
+      "monthlyRate": 39,
       "daysLeft": 95,
       "reorderQty": 59,
       "periods": {
@@ -26890,8 +26784,8 @@
       "currentStock": 670,
       "dailyRate": 1.3,
       "monthlyRate": 39,
-      "daysLeft": 515,
-      "reorderQty": 59,
+      "daysLeft": 517,
+      "reorderQty": 58,
       "periods": {
         "7": {
           "totalOut": 20,
@@ -26997,7 +26891,7 @@
       "dailyRate": 1.3,
       "monthlyRate": 39,
       "daysLeft": 46,
-      "reorderQty": 59,
+      "reorderQty": 58,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -27093,6 +26987,112 @@
       }
     },
     {
+      "name": "Steering Wheel D-Shape (SW003)",
+      "cat": "Steering Wheel",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 356,
+      "totalOut": 346,
+      "currentStock": 10,
+      "dailyRate": 1.3,
+      "monthlyRate": 38,
+      "daysLeft": 8,
+      "reorderQty": 58,
+      "periods": {
+        "7": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        },
+        "30": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        },
+        "90": {
+          "totalOut": 57,
+          "dailyRate": 0.6,
+          "monthlyRate": 19,
+          "daysLeft": 16,
+          "reorderQty": 29
+        }
+      },
+      "trend": [
+        66,
+        30,
+        0,
+        21,
+        8,
+        29,
+        0,
+        24,
+        0,
+        0,
+        11,
+        5,
+        0,
+        0,
+        0,
+        22,
+        6,
+        0,
+        20,
+        0,
+        0,
+        0,
+        39,
+        8,
+        0,
+        3,
+        11,
+        0,
+        0,
+        0,
+        8,
+        5,
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "monthlyOut": [
+        0,
+        7,
+        11,
+        0,
+        66,
+        9,
+        7,
+        64,
+        55,
+        2,
+        20,
+        36,
+        114,
+        121,
+        57,
+        16,
+        28,
+        20,
+        50,
+        11,
+        43,
+        0
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 43,
+        "prev": 55
+      }
+    },
+    {
       "name": "Solar Jet (SOL013)",
       "cat": "Solar Perfume",
       "loc": "Jhilmil",
@@ -27102,8 +27102,8 @@
       "currentStock": 735,
       "dailyRate": 1.3,
       "monthlyRate": 38,
-      "daysLeft": 575,
-      "reorderQty": 58,
+      "daysLeft": 577,
+      "reorderQty": 57,
       "periods": {
         "7": {
           "totalOut": 15,
@@ -27206,8 +27206,8 @@
       "totalIn": 307,
       "totalOut": 337,
       "currentStock": -30,
-      "dailyRate": 1.3,
-      "monthlyRate": 38,
+      "dailyRate": 1.2,
+      "monthlyRate": 37,
       "daysLeft": -24,
       "reorderQty": 56,
       "periods": {
@@ -27226,11 +27226,11 @@
           "reorderQty": 0
         },
         "90": {
-          "totalOut": 30,
-          "dailyRate": 0.3,
-          "monthlyRate": 10,
-          "daysLeft": -90,
-          "reorderQty": 15
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
         }
       },
       "trend": [
@@ -27327,11 +27327,11 @@
           "reorderQty": 0
         },
         "90": {
-          "totalOut": 215,
-          "dailyRate": 2.4,
-          "monthlyRate": 72,
+          "totalOut": 185,
+          "dailyRate": 2.1,
+          "monthlyRate": 62,
           "daysLeft": 0,
-          "reorderQty": 108
+          "reorderQty": 92
         }
       },
       "trend": [
@@ -27411,7 +27411,7 @@
       "dailyRate": 1.2,
       "monthlyRate": 36,
       "daysLeft": -42,
-      "reorderQty": 54,
+      "reorderQty": 53,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -27517,7 +27517,7 @@
       "dailyRate": 1.2,
       "monthlyRate": 36,
       "daysLeft": 182,
-      "reorderQty": 54,
+      "reorderQty": 53,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -27617,8 +27617,8 @@
       "currentStock": 180,
       "dailyRate": 1.2,
       "monthlyRate": 36,
-      "daysLeft": 151,
-      "reorderQty": 54,
+      "daysLeft": 152,
+      "reorderQty": 53,
       "periods": {
         "7": {
           "totalOut": 20,
@@ -27718,8 +27718,8 @@
       "currentStock": 220,
       "dailyRate": 1.2,
       "monthlyRate": 36,
-      "daysLeft": 185,
-      "reorderQty": 54,
+      "daysLeft": 186,
+      "reorderQty": 53,
       "periods": {
         "7": {
           "totalOut": 10,
@@ -27923,8 +27923,8 @@
       "totalIn": 500,
       "totalOut": 310,
       "currentStock": 190,
-      "dailyRate": 1.2,
-      "monthlyRate": 35,
+      "dailyRate": 1.1,
+      "monthlyRate": 34,
       "daysLeft": 165,
       "reorderQty": 52,
       "periods": {
@@ -28026,7 +28026,7 @@
       "currentStock": 114,
       "dailyRate": 1.1,
       "monthlyRate": 34,
-      "daysLeft": 99,
+      "daysLeft": 100,
       "reorderQty": 52,
       "periods": {
         "7": {
@@ -28233,7 +28233,7 @@
       "currentStock": 245,
       "dailyRate": 1.1,
       "monthlyRate": 34,
-      "daysLeft": 216,
+      "daysLeft": 217,
       "reorderQty": 51,
       "periods": {
         "7": {
@@ -28536,7 +28536,7 @@
       "currentStock": 500,
       "dailyRate": 1.1,
       "monthlyRate": 33,
-      "daysLeft": 448,
+      "daysLeft": 450,
       "reorderQty": 50,
       "periods": {
         "7": {
@@ -28628,6 +28628,107 @@
       ]
     },
     {
+      "name": "75Cm Skirting (AF056)",
+      "cat": "Air Flow",
+      "loc": "Jhilmil",
+      "unit": "Set",
+      "totalIn": 495,
+      "totalOut": 300,
+      "currentStock": 195,
+      "dailyRate": 1.1,
+      "monthlyRate": 33,
+      "daysLeft": 176,
+      "reorderQty": 50,
+      "periods": {
+        "7": {
+          "totalOut": 175,
+          "dailyRate": 25,
+          "monthlyRate": 750,
+          "daysLeft": 8,
+          "reorderQty": 1125
+        },
+        "30": {
+          "totalOut": 205,
+          "dailyRate": 6.8,
+          "monthlyRate": 205,
+          "daysLeft": 29,
+          "reorderQty": 308
+        },
+        "90": {
+          "totalOut": 205,
+          "dailyRate": 2.3,
+          "monthlyRate": 68,
+          "daysLeft": 86,
+          "reorderQty": 103
+        }
+      },
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        0,
+        0,
+        10,
+        0,
+        0,
+        10,
+        10,
+        0,
+        10,
+        10,
+        38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        170
+      ],
+      "monthlyOut": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        55,
+        50,
+        0,
+        0,
+        7,
+        20,
+        30,
+        38,
+        0,
+        0,
+        0,
+        205
+      ]
+    },
+    {
       "name": "Blind Spot Mirror 055 (BSM022)",
       "cat": "Blind Spot Mirror",
       "loc": "Jhilmil",
@@ -28637,7 +28738,7 @@
       "currentStock": 1100,
       "dailyRate": 1.1,
       "monthlyRate": 33,
-      "daysLeft": 986,
+      "daysLeft": 990,
       "reorderQty": 50,
       "periods": {
         "7": {
@@ -29046,7 +29147,7 @@
       "currentStock": 2676,
       "dailyRate": 1.1,
       "monthlyRate": 33,
-      "daysLeft": 2399,
+      "daysLeft": 2408,
       "reorderQty": 50,
       "periods": {
         "7": {
@@ -29473,11 +29574,11 @@
           "reorderQty": 0
         },
         "90": {
-          "totalOut": 29,
-          "dailyRate": 0.3,
-          "monthlyRate": 10,
-          "daysLeft": -90,
-          "reorderQty": 15
+          "totalOut": 19,
+          "dailyRate": 0.2,
+          "monthlyRate": 6,
+          "daysLeft": -137,
+          "reorderQty": 10
         }
       },
       "trend": [
@@ -29561,8 +29662,8 @@
       "currentStock": 690,
       "dailyRate": 1.1,
       "monthlyRate": 32,
-      "daysLeft": 640,
-      "reorderQty": 49,
+      "daysLeft": 642,
+      "reorderQty": 48,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -29663,7 +29764,7 @@
       "dailyRate": 1.1,
       "monthlyRate": 32,
       "daysLeft": 0,
-      "reorderQty": 49,
+      "reorderQty": 48,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -29763,7 +29864,7 @@
       "currentStock": 211,
       "dailyRate": 1.1,
       "monthlyRate": 32,
-      "daysLeft": 196,
+      "daysLeft": 197,
       "reorderQty": 48,
       "periods": {
         "7": {
@@ -29864,7 +29965,7 @@
       "currentStock": 1594,
       "dailyRate": 1.1,
       "monthlyRate": 32,
-      "daysLeft": 1489,
+      "daysLeft": 1494,
       "reorderQty": 48,
       "periods": {
         "7": {
@@ -29882,11 +29983,11 @@
           "reorderQty": 30
         },
         "90": {
-          "totalOut": 131,
-          "dailyRate": 1.5,
-          "monthlyRate": 44,
-          "daysLeft": 1095,
-          "reorderQty": 66
+          "totalOut": 80,
+          "dailyRate": 0.9,
+          "monthlyRate": 27,
+          "daysLeft": 1793,
+          "reorderQty": 40
         }
       },
       "trend": [
@@ -30076,7 +30177,7 @@
       "currentStock": 540,
       "dailyRate": 1,
       "monthlyRate": 30,
-      "daysLeft": 538,
+      "daysLeft": 540,
       "reorderQty": 45,
       "periods": {
         "7": {
@@ -30177,7 +30278,7 @@
       "currentStock": 640,
       "dailyRate": 1,
       "monthlyRate": 30,
-      "daysLeft": 638,
+      "daysLeft": 640,
       "reorderQty": 45,
       "periods": {
         "7": {
@@ -30594,9 +30695,9 @@
       "totalIn": 383,
       "totalOut": 256,
       "currentStock": 127,
-      "dailyRate": 1,
-      "monthlyRate": 29,
-      "daysLeft": 133,
+      "dailyRate": 0.9,
+      "monthlyRate": 28,
+      "daysLeft": 134,
       "reorderQty": 43,
       "periods": {
         "7": {
@@ -30702,7 +30803,7 @@
       "currentStock": 483,
       "dailyRate": 0.9,
       "monthlyRate": 28,
-      "daysLeft": 512,
+      "daysLeft": 513,
       "reorderQty": 42,
       "periods": {
         "7": {
@@ -30808,7 +30909,7 @@
       "currentStock": 180,
       "dailyRate": 0.9,
       "monthlyRate": 28,
-      "daysLeft": 192,
+      "daysLeft": 193,
       "reorderQty": 42,
       "periods": {
         "7": {
@@ -31006,107 +31107,6 @@
       ]
     },
     {
-      "name": "75Cm Skirting (AF056)",
-      "cat": "Air Flow",
-      "loc": "Jhilmil",
-      "unit": "Set",
-      "totalIn": 495,
-      "totalOut": 250,
-      "currentStock": 245,
-      "dailyRate": 0.9,
-      "monthlyRate": 28,
-      "daysLeft": 264,
-      "reorderQty": 42,
-      "periods": {
-        "7": {
-          "totalOut": 125,
-          "dailyRate": 17.9,
-          "monthlyRate": 536,
-          "daysLeft": 14,
-          "reorderQty": 804
-        },
-        "30": {
-          "totalOut": 155,
-          "dailyRate": 5.2,
-          "monthlyRate": 155,
-          "daysLeft": 47,
-          "reorderQty": 233
-        },
-        "90": {
-          "totalOut": 155,
-          "dailyRate": 1.7,
-          "monthlyRate": 52,
-          "daysLeft": 142,
-          "reorderQty": 78
-        }
-      },
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        7,
-        0,
-        0,
-        10,
-        0,
-        0,
-        10,
-        10,
-        0,
-        10,
-        10,
-        38,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        35,
-        120
-      ],
-      "monthlyOut": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        55,
-        50,
-        0,
-        0,
-        7,
-        20,
-        30,
-        38,
-        0,
-        0,
-        0,
-        155
-      ]
-    },
-    {
       "name": "Grill Light Flesher (LGH013)",
       "cat": "Light",
       "loc": "Jhilmil",
@@ -31116,7 +31116,7 @@
       "currentStock": 500,
       "dailyRate": 0.9,
       "monthlyRate": 28,
-      "daysLeft": 538,
+      "daysLeft": 540,
       "reorderQty": 42,
       "periods": {
         "7": {
@@ -31640,7 +31640,7 @@
       "totalOut": 238,
       "currentStock": 62,
       "dailyRate": 0.9,
-      "monthlyRate": 27,
+      "monthlyRate": 26,
       "daysLeft": 70,
       "reorderQty": 40,
       "periods": {
@@ -31740,8 +31740,8 @@
       "totalIn": 229,
       "totalOut": 229,
       "currentStock": 0,
-      "dailyRate": 0.9,
-      "monthlyRate": 26,
+      "dailyRate": 0.8,
+      "monthlyRate": 25,
       "daysLeft": 0,
       "reorderQty": 38,
       "periods": {
@@ -31848,7 +31848,7 @@
       "currentStock": 375,
       "dailyRate": 0.8,
       "monthlyRate": 25,
-      "daysLeft": 448,
+      "daysLeft": 450,
       "reorderQty": 38,
       "periods": {
         "7": {
@@ -31954,7 +31954,7 @@
       "currentStock": 139,
       "dailyRate": 0.8,
       "monthlyRate": 24,
-      "daysLeft": 172,
+      "daysLeft": 173,
       "reorderQty": 36,
       "periods": {
         "7": {
@@ -32073,11 +32073,11 @@
           "reorderQty": 0
         },
         "90": {
-          "totalOut": 50,
-          "dailyRate": 0.6,
-          "monthlyRate": 17,
-          "daysLeft": -90,
-          "reorderQty": 25
+          "totalOut": 40,
+          "dailyRate": 0.4,
+          "monthlyRate": 13,
+          "daysLeft": -112,
+          "reorderQty": 20
         }
       },
       "trend": [
@@ -32156,7 +32156,7 @@
       "currentStock": 280,
       "dailyRate": 0.8,
       "monthlyRate": 23,
-      "daysLeft": 359,
+      "daysLeft": 360,
       "reorderQty": 35,
       "periods": {
         "7": {
@@ -32474,7 +32474,7 @@
       "currentStock": 73,
       "dailyRate": 0.7,
       "monthlyRate": 22,
-      "daysLeft": 98,
+      "daysLeft": 99,
       "reorderQty": 33,
       "periods": {
         "7": {
@@ -32580,7 +32580,7 @@
       "currentStock": 670,
       "dailyRate": 0.7,
       "monthlyRate": 22,
-      "daysLeft": 901,
+      "daysLeft": 905,
       "reorderQty": 33,
       "periods": {
         "7": {
@@ -32787,7 +32787,7 @@
       "currentStock": 1800,
       "dailyRate": 0.7,
       "monthlyRate": 22,
-      "daysLeft": 2421,
+      "daysLeft": 2430,
       "reorderQty": 33,
       "periods": {
         "7": {
@@ -33100,7 +33100,7 @@
       "currentStock": 800,
       "dailyRate": 0.7,
       "monthlyRate": 22,
-      "daysLeft": 1076,
+      "daysLeft": 1080,
       "reorderQty": 33,
       "periods": {
         "7": {
@@ -33620,7 +33620,7 @@
       "currentStock": 50,
       "dailyRate": 0.7,
       "monthlyRate": 22,
-      "daysLeft": 67,
+      "daysLeft": 68,
       "reorderQty": 33,
       "periods": {
         "7": {
@@ -34050,11 +34050,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 48,
-          "dailyRate": 1.6,
-          "monthlyRate": 48,
-          "daysLeft": 15,
-          "reorderQty": 72
+          "totalOut": 24,
+          "dailyRate": 0.8,
+          "monthlyRate": 24,
+          "daysLeft": 30,
+          "reorderQty": 36
         },
         "90": {
           "totalOut": 96,
@@ -34145,7 +34145,7 @@
       "currentStock": 276,
       "dailyRate": 0.7,
       "monthlyRate": 21,
-      "daysLeft": 387,
+      "daysLeft": 388,
       "reorderQty": 32,
       "periods": {
         "7": {
@@ -34347,7 +34347,7 @@
       "currentStock": 840,
       "dailyRate": 0.7,
       "monthlyRate": 21,
-      "daysLeft": 1189,
+      "daysLeft": 1194,
       "reorderQty": 32,
       "periods": {
         "7": {
@@ -34453,8 +34453,8 @@
       "currentStock": 200,
       "dailyRate": 0.7,
       "monthlyRate": 21,
-      "daysLeft": 285,
-      "reorderQty": 32,
+      "daysLeft": 286,
+      "reorderQty": 31,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -34547,6 +34547,112 @@
         "month": "2026-11",
         "cur": 0,
         "prev": 150
+      }
+    },
+    {
+      "name": "Air Bed (OTH001)",
+      "cat": "Other",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 500,
+      "totalOut": 189,
+      "currentStock": 311,
+      "dailyRate": 0.7,
+      "monthlyRate": 21,
+      "daysLeft": 444,
+      "reorderQty": 31,
+      "periods": {
+        "7": {
+          "totalOut": 20,
+          "dailyRate": 2.9,
+          "monthlyRate": 86,
+          "daysLeft": 109,
+          "reorderQty": 129
+        },
+        "30": {
+          "totalOut": 54,
+          "dailyRate": 1.8,
+          "monthlyRate": 54,
+          "daysLeft": 173,
+          "reorderQty": 81
+        },
+        "90": {
+          "totalOut": 189,
+          "dailyRate": 2.1,
+          "monthlyRate": 63,
+          "daysLeft": 148,
+          "reorderQty": 95
+        }
+      },
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        25,
+        60,
+        10,
+        10,
+        0,
+        5,
+        0,
+        27,
+        12,
+        0,
+        10,
+        20
+      ],
+      "monthlyOut": [
+        0,
+        0,
+        10,
+        0,
+        80,
+        90,
+        180,
+        90,
+        60,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        105,
+        30,
+        54
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 30,
+        "prev": 60
       }
     },
     {
@@ -34665,7 +34771,7 @@
       "currentStock": 180,
       "dailyRate": 0.7,
       "monthlyRate": 20,
-      "daysLeft": 269,
+      "daysLeft": 270,
       "reorderQty": 30,
       "periods": {
         "7": {
@@ -34771,7 +34877,7 @@
       "currentStock": 264,
       "dailyRate": 0.7,
       "monthlyRate": 20,
-      "daysLeft": 395,
+      "daysLeft": 396,
       "reorderQty": 30,
       "periods": {
         "7": {
@@ -34973,7 +35079,7 @@
       "currentStock": 3710,
       "dailyRate": 0.7,
       "monthlyRate": 20,
-      "daysLeft": 5544,
+      "daysLeft": 5565,
       "reorderQty": 30,
       "periods": {
         "7": {
@@ -35286,7 +35392,7 @@
       "currentStock": 240,
       "dailyRate": 0.6,
       "monthlyRate": 19,
-      "daysLeft": 380,
+      "daysLeft": 381,
       "reorderQty": 28,
       "periods": {
         "7": {
@@ -35489,112 +35595,6 @@
       }
     },
     {
-      "name": "Air Bed (OTH001)",
-      "cat": "Other",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 500,
-      "totalOut": 169,
-      "currentStock": 331,
-      "dailyRate": 0.6,
-      "monthlyRate": 19,
-      "daysLeft": 527,
-      "reorderQty": 28,
-      "periods": {
-        "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "30": {
-          "totalOut": 34,
-          "dailyRate": 1.1,
-          "monthlyRate": 34,
-          "daysLeft": 292,
-          "reorderQty": 51
-        },
-        "90": {
-          "totalOut": 169,
-          "dailyRate": 1.9,
-          "monthlyRate": 56,
-          "daysLeft": 176,
-          "reorderQty": 85
-        }
-      },
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        10,
-        25,
-        60,
-        10,
-        10,
-        0,
-        5,
-        0,
-        27,
-        12,
-        0,
-        10,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        0,
-        10,
-        0,
-        80,
-        90,
-        180,
-        90,
-        60,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        105,
-        30,
-        34
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 30,
-        "prev": 60
-      }
-    },
-    {
       "name": "Touch Up Paint Flo. Orange (PNT010)",
       "cat": "Paint",
       "loc": "A9",
@@ -35604,7 +35604,7 @@
       "currentStock": 492,
       "dailyRate": 0.6,
       "monthlyRate": 19,
-      "daysLeft": 788,
+      "daysLeft": 791,
       "reorderQty": 28,
       "periods": {
         "7": {
@@ -35912,7 +35912,7 @@
       "currentStock": 720,
       "dailyRate": 0.6,
       "monthlyRate": 18,
-      "daysLeft": 1211,
+      "daysLeft": 1215,
       "reorderQty": 27,
       "periods": {
         "7": {
@@ -36018,7 +36018,7 @@
       "currentStock": 583,
       "dailyRate": 0.6,
       "monthlyRate": 18,
-      "daysLeft": 980,
+      "daysLeft": 984,
       "reorderQty": 27,
       "periods": {
         "7": {
@@ -36325,8 +36325,8 @@
       "totalOut": 157,
       "currentStock": 435,
       "dailyRate": 0.6,
-      "monthlyRate": 18,
-      "daysLeft": 745,
+      "monthlyRate": 17,
+      "daysLeft": 748,
       "reorderQty": 26,
       "periods": {
         "7": {
@@ -36538,7 +36538,7 @@
       "currentStock": 189,
       "dailyRate": 0.6,
       "monthlyRate": 17,
-      "daysLeft": 339,
+      "daysLeft": 340,
       "reorderQty": 25,
       "periods": {
         "7": {
@@ -36639,7 +36639,7 @@
       "currentStock": 250,
       "dailyRate": 0.6,
       "monthlyRate": 17,
-      "daysLeft": 448,
+      "daysLeft": 450,
       "reorderQty": 25,
       "periods": {
         "7": {
@@ -36745,7 +36745,7 @@
       "currentStock": 500,
       "dailyRate": 0.6,
       "monthlyRate": 17,
-      "daysLeft": 897,
+      "daysLeft": 900,
       "reorderQty": 25,
       "periods": {
         "7": {
@@ -36846,7 +36846,7 @@
       "currentStock": 310,
       "dailyRate": 0.6,
       "monthlyRate": 17,
-      "daysLeft": 556,
+      "daysLeft": 558,
       "reorderQty": 25,
       "periods": {
         "7": {
@@ -36952,7 +36952,7 @@
       "currentStock": 443,
       "dailyRate": 0.6,
       "monthlyRate": 17,
-      "daysLeft": 800,
+      "daysLeft": 803,
       "reorderQty": 25,
       "periods": {
         "7": {
@@ -37058,8 +37058,8 @@
       "currentStock": 208,
       "dailyRate": 0.5,
       "monthlyRate": 16,
-      "daysLeft": 381,
-      "reorderQty": 25,
+      "daysLeft": 382,
+      "reorderQty": 24,
       "periods": {
         "7": {
           "totalOut": 0,
@@ -37573,7 +37573,7 @@
       "currentStock": 160,
       "dailyRate": 0.5,
       "monthlyRate": 16,
-      "daysLeft": 307,
+      "daysLeft": 309,
       "reorderQty": 23,
       "periods": {
         "7": {
@@ -37674,7 +37674,7 @@
       "currentStock": 310,
       "dailyRate": 0.5,
       "monthlyRate": 15,
-      "daysLeft": 618,
+      "daysLeft": 620,
       "reorderQty": 23,
       "periods": {
         "7": {
@@ -37780,7 +37780,7 @@
       "currentStock": 959,
       "dailyRate": 0.5,
       "monthlyRate": 15,
-      "daysLeft": 1925,
+      "daysLeft": 1932,
       "reorderQty": 22,
       "periods": {
         "7": {
@@ -37886,7 +37886,7 @@
       "currentStock": 144,
       "dailyRate": 0.5,
       "monthlyRate": 15,
-      "daysLeft": 293,
+      "daysLeft": 295,
       "reorderQty": 22,
       "periods": {
         "7": {
@@ -37992,7 +37992,7 @@
       "currentStock": 152,
       "dailyRate": 0.5,
       "monthlyRate": 15,
-      "daysLeft": 310,
+      "daysLeft": 311,
       "reorderQty": 22,
       "periods": {
         "7": {
@@ -38194,7 +38194,7 @@
       "currentStock": 120,
       "dailyRate": 0.5,
       "monthlyRate": 14,
-      "daysLeft": 250,
+      "daysLeft": 251,
       "reorderQty": 22,
       "periods": {
         "7": {
@@ -38525,11 +38525,11 @@
           "reorderQty": 0
         },
         "90": {
-          "totalOut": 57,
+          "totalOut": 52,
           "dailyRate": 0.6,
-          "monthlyRate": 19,
-          "daysLeft": 55,
-          "reorderQty": 29
+          "monthlyRate": 17,
+          "daysLeft": 61,
+          "reorderQty": 26
         }
       },
       "trend": [
@@ -38916,7 +38916,7 @@
       "currentStock": 80,
       "dailyRate": 0.4,
       "monthlyRate": 13,
-      "daysLeft": 179,
+      "daysLeft": 180,
       "reorderQty": 20,
       "periods": {
         "7": {
@@ -39005,6 +39005,107 @@
         0,
         0,
         0
+      ]
+    },
+    {
+      "name": "Door Guard 3R 2108 (DG003)",
+      "cat": "Door Guard",
+      "loc": "Jhilmil",
+      "unit": "Set",
+      "totalIn": 419,
+      "totalOut": 119,
+      "currentStock": 300,
+      "dailyRate": 0.4,
+      "monthlyRate": 13,
+      "daysLeft": 681,
+      "reorderQty": 20,
+      "periods": {
+        "7": {
+          "totalOut": 100,
+          "dailyRate": 14.3,
+          "monthlyRate": 429,
+          "daysLeft": 21,
+          "reorderQty": 643
+        },
+        "30": {
+          "totalOut": 100,
+          "dailyRate": 3.3,
+          "monthlyRate": 100,
+          "daysLeft": 90,
+          "reorderQty": 150
+        },
+        "90": {
+          "totalOut": 100,
+          "dailyRate": 1.1,
+          "monthlyRate": 33,
+          "daysLeft": 270,
+          "reorderQty": 50
+        }
+      },
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100
+      ],
+      "monthlyOut": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        100,
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        100
       ]
     },
     {
@@ -39118,7 +39219,7 @@
       "currentStock": 234,
       "dailyRate": 0.4,
       "monthlyRate": 13,
-      "daysLeft": 552,
+      "daysLeft": 554,
       "reorderQty": 19,
       "periods": {
         "7": {
@@ -39532,7 +39633,7 @@
       "currentStock": 140,
       "dailyRate": 0.4,
       "monthlyRate": 12,
-      "daysLeft": 339,
+      "daysLeft": 341,
       "reorderQty": 19,
       "periods": {
         "7": {
@@ -39744,7 +39845,7 @@
       "currentStock": 30,
       "dailyRate": 0.4,
       "monthlyRate": 12,
-      "daysLeft": 73,
+      "daysLeft": 74,
       "reorderQty": 18,
       "periods": {
         "7": {
@@ -40057,7 +40158,7 @@
       "currentStock": 395,
       "dailyRate": 0.4,
       "monthlyRate": 12,
-      "daysLeft": 1012,
+      "daysLeft": 1016,
       "reorderQty": 18,
       "periods": {
         "7": {
@@ -40471,7 +40572,7 @@
       "currentStock": 25,
       "dailyRate": 0.4,
       "monthlyRate": 11,
-      "daysLeft": 67,
+      "daysLeft": 68,
       "reorderQty": 17,
       "periods": {
         "7": {
@@ -40678,7 +40779,7 @@
       "currentStock": 100,
       "dailyRate": 0.4,
       "monthlyRate": 11,
-      "daysLeft": 269,
+      "daysLeft": 270,
       "reorderQty": 17,
       "periods": {
         "7": {
@@ -40784,7 +40885,7 @@
       "currentStock": 400,
       "dailyRate": 0.4,
       "monthlyRate": 11,
-      "daysLeft": 1076,
+      "daysLeft": 1080,
       "reorderQty": 17,
       "periods": {
         "7": {
@@ -40991,7 +41092,7 @@
       "currentStock": 200,
       "dailyRate": 0.4,
       "monthlyRate": 11,
-      "daysLeft": 538,
+      "daysLeft": 540,
       "reorderQty": 17,
       "periods": {
         "7": {
@@ -41304,7 +41405,7 @@
       "currentStock": 200,
       "dailyRate": 0.4,
       "monthlyRate": 11,
-      "daysLeft": 538,
+      "daysLeft": 540,
       "reorderQty": 17,
       "periods": {
         "7": {
@@ -41607,7 +41708,7 @@
       "currentStock": 700,
       "dailyRate": 0.4,
       "monthlyRate": 11,
-      "daysLeft": 1883,
+      "daysLeft": 1890,
       "reorderQty": 17,
       "periods": {
         "7": {
@@ -42016,7 +42117,7 @@
       "currentStock": 400,
       "dailyRate": 0.4,
       "monthlyRate": 11,
-      "daysLeft": 1076,
+      "daysLeft": 1080,
       "reorderQty": 17,
       "periods": {
         "7": {
@@ -42319,7 +42420,7 @@
       "currentStock": 305,
       "dailyRate": 0.4,
       "monthlyRate": 11,
-      "daysLeft": 864,
+      "daysLeft": 867,
       "reorderQty": 16,
       "periods": {
         "7": {
@@ -42526,7 +42627,7 @@
       "currentStock": 113,
       "dailyRate": 0.3,
       "monthlyRate": 10,
-      "daysLeft": 330,
+      "daysLeft": 332,
       "reorderQty": 15,
       "periods": {
         "7": {
@@ -42733,7 +42834,7 @@
       "currentStock": 140,
       "dailyRate": 0.3,
       "monthlyRate": 10,
-      "daysLeft": 418,
+      "daysLeft": 420,
       "reorderQty": 15,
       "periods": {
         "7": {
@@ -42839,7 +42940,7 @@
       "currentStock": 210,
       "dailyRate": 0.3,
       "monthlyRate": 10,
-      "daysLeft": 628,
+      "daysLeft": 630,
       "reorderQty": 15,
       "periods": {
         "7": {
@@ -42850,11 +42951,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 40,
-          "dailyRate": 1.3,
-          "monthlyRate": 40,
-          "daysLeft": 158,
-          "reorderQty": 60
+          "totalOut": 30,
+          "dailyRate": 1,
+          "monthlyRate": 30,
+          "daysLeft": 210,
+          "reorderQty": 45
         },
         "90": {
           "totalOut": 80,
@@ -42945,7 +43046,7 @@
       "currentStock": 310,
       "dailyRate": 0.3,
       "monthlyRate": 10,
-      "daysLeft": 927,
+      "daysLeft": 930,
       "reorderQty": 15,
       "periods": {
         "7": {
@@ -43046,7 +43147,7 @@
       "currentStock": 24,
       "dailyRate": 0.3,
       "monthlyRate": 10,
-      "daysLeft": 73,
+      "daysLeft": 74,
       "reorderQty": 15,
       "periods": {
         "7": {
@@ -43354,7 +43455,7 @@
       "currentStock": 240,
       "dailyRate": 0.3,
       "monthlyRate": 9,
-      "daysLeft": 760,
+      "daysLeft": 762,
       "reorderQty": 14,
       "periods": {
         "7": {
@@ -43460,7 +43561,7 @@
       "currentStock": 85,
       "dailyRate": 0.3,
       "monthlyRate": 9,
-      "daysLeft": 269,
+      "daysLeft": 270,
       "reorderQty": 14,
       "periods": {
         "7": {
@@ -43561,7 +43662,7 @@
       "currentStock": 516,
       "dailyRate": 0.3,
       "monthlyRate": 9,
-      "daysLeft": 1652,
+      "daysLeft": 1659,
       "reorderQty": 14,
       "periods": {
         "7": {
@@ -43667,7 +43768,7 @@
       "currentStock": -10,
       "dailyRate": 0.3,
       "monthlyRate": 9,
-      "daysLeft": -32,
+      "daysLeft": -33,
       "reorderQty": 14,
       "periods": {
         "7": {
@@ -43773,7 +43874,7 @@
       "currentStock": 375,
       "dailyRate": 0.3,
       "monthlyRate": 9,
-      "daysLeft": 1245,
+      "daysLeft": 1250,
       "reorderQty": 14,
       "periods": {
         "7": {
@@ -43980,7 +44081,7 @@
       "currentStock": 140,
       "dailyRate": 0.3,
       "monthlyRate": 9,
-      "daysLeft": 471,
+      "daysLeft": 473,
       "reorderQty": 13,
       "periods": {
         "7": {
@@ -44086,7 +44187,7 @@
       "currentStock": 820,
       "dailyRate": 0.3,
       "monthlyRate": 9,
-      "daysLeft": 2757,
+      "daysLeft": 2768,
       "reorderQty": 13,
       "periods": {
         "7": {
@@ -44187,7 +44288,7 @@
       "currentStock": 360,
       "dailyRate": 0.3,
       "monthlyRate": 9,
-      "daysLeft": 1211,
+      "daysLeft": 1215,
       "reorderQty": 13,
       "periods": {
         "7": {
@@ -44707,7 +44808,7 @@
       "currentStock": 220,
       "dailyRate": 0.3,
       "monthlyRate": 9,
-      "daysLeft": 740,
+      "daysLeft": 743,
       "reorderQty": 13,
       "periods": {
         "7": {
@@ -44718,11 +44819,11 @@
           "reorderQty": 0
         },
         "30": {
-          "totalOut": 20,
-          "dailyRate": 0.7,
-          "monthlyRate": 20,
-          "daysLeft": 330,
-          "reorderQty": 30
+          "totalOut": 10,
+          "dailyRate": 0.3,
+          "monthlyRate": 10,
+          "daysLeft": 660,
+          "reorderQty": 15
         },
         "90": {
           "totalOut": 30,
@@ -45020,7 +45121,7 @@
       "currentStock": 270,
       "dailyRate": 0.3,
       "monthlyRate": 8,
-      "daysLeft": 1038,
+      "daysLeft": 1041,
       "reorderQty": 12,
       "periods": {
         "7": {
@@ -45126,7 +45227,7 @@
       "currentStock": 38,
       "dailyRate": 0.3,
       "monthlyRate": 8,
-      "daysLeft": 146,
+      "daysLeft": 147,
       "reorderQty": 12,
       "periods": {
         "7": {
@@ -45434,7 +45535,7 @@
       "currentStock": 328,
       "dailyRate": 0.3,
       "monthlyRate": 8,
-      "daysLeft": 1260,
+      "daysLeft": 1265,
       "reorderQty": 12,
       "periods": {
         "7": {
@@ -45747,7 +45848,7 @@
       "currentStock": 100,
       "dailyRate": 0.2,
       "monthlyRate": 7,
-      "daysLeft": 408,
+      "daysLeft": 409,
       "reorderQty": 11,
       "periods": {
         "7": {
@@ -45949,7 +46050,7 @@
       "currentStock": 40,
       "dailyRate": 0.2,
       "monthlyRate": 7,
-      "daysLeft": 168,
+      "daysLeft": 169,
       "reorderQty": 11,
       "periods": {
         "7": {
@@ -46257,7 +46358,7 @@
       "currentStock": 265,
       "dailyRate": 0.2,
       "monthlyRate": 7,
-      "daysLeft": 1188,
+      "daysLeft": 1193,
       "reorderQty": 10,
       "periods": {
         "7": {
@@ -46459,7 +46560,7 @@
       "currentStock": 26,
       "dailyRate": 0.2,
       "monthlyRate": 6,
-      "daysLeft": 127,
+      "daysLeft": 128,
       "reorderQty": 9,
       "periods": {
         "7": {
@@ -46762,7 +46863,7 @@
       "currentStock": 69,
       "dailyRate": 0.2,
       "monthlyRate": 6,
-      "daysLeft": 364,
+      "daysLeft": 365,
       "reorderQty": 9,
       "periods": {
         "7": {
@@ -46868,7 +46969,7 @@
       "currentStock": 300,
       "dailyRate": 0.2,
       "monthlyRate": 6,
-      "daysLeft": 1614,
+      "daysLeft": 1620,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -46969,7 +47070,7 @@
       "currentStock": 50,
       "dailyRate": 0.2,
       "monthlyRate": 6,
-      "daysLeft": 269,
+      "daysLeft": 270,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -47070,7 +47171,7 @@
       "currentStock": 50,
       "dailyRate": 0.2,
       "monthlyRate": 6,
-      "daysLeft": 269,
+      "daysLeft": 270,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -47484,7 +47585,7 @@
       "currentStock": 92,
       "dailyRate": 0.2,
       "monthlyRate": 6,
-      "daysLeft": 495,
+      "daysLeft": 497,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -47585,7 +47686,7 @@
       "currentStock": 265,
       "dailyRate": 0.2,
       "monthlyRate": 6,
-      "daysLeft": 1426,
+      "daysLeft": 1431,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -47686,7 +47787,7 @@
       "currentStock": -30,
       "dailyRate": 0.2,
       "monthlyRate": 6,
-      "daysLeft": -161,
+      "daysLeft": -162,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -47792,7 +47893,7 @@
       "currentStock": 150,
       "dailyRate": 0.2,
       "monthlyRate": 6,
-      "daysLeft": 807,
+      "daysLeft": 810,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -48100,7 +48201,7 @@
       "currentStock": 192,
       "dailyRate": 0.2,
       "monthlyRate": 5,
-      "daysLeft": 1076,
+      "daysLeft": 1080,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -48307,7 +48408,7 @@
       "currentStock": 237,
       "dailyRate": 0.2,
       "monthlyRate": 5,
-      "daysLeft": 1386,
+      "daysLeft": 1391,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -48408,7 +48509,7 @@
       "currentStock": 720,
       "dailyRate": 0.2,
       "monthlyRate": 5,
-      "daysLeft": 4304,
+      "daysLeft": 4320,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -48514,7 +48615,7 @@
       "currentStock": 87,
       "dailyRate": 0.2,
       "monthlyRate": 5,
-      "daysLeft": 520,
+      "daysLeft": 522,
       "reorderQty": 8,
       "periods": {
         "7": {
@@ -48919,6 +49020,112 @@
       ]
     },
     {
+      "name": "Back Cushion CR (OTH027)",
+      "cat": "Other",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 0,
+      "totalOut": 43,
+      "currentStock": -43,
+      "dailyRate": 0.2,
+      "monthlyRate": 5,
+      "daysLeft": -270,
+      "reorderQty": 7,
+      "periods": {
+        "7": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        },
+        "30": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        },
+        "90": {
+          "totalOut": 19,
+          "dailyRate": 0.2,
+          "monthlyRate": 6,
+          "daysLeft": -204,
+          "reorderQty": 10
+        }
+      },
+      "trend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        10,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        5,
+        0,
+        0,
+        5,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "monthlyOut": [
+        0,
+        4,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        3,
+        0,
+        0,
+        0,
+        0,
+        15,
+        0,
+        9,
+        15,
+        4,
+        0
+      ],
+      "yoy": {
+        "month": "2026-11",
+        "cur": 4,
+        "prev": 0
+      }
+    },
+    {
       "name": "Silencer Show 6029 (SS005)",
       "cat": "Silencer Show",
       "loc": "Jhilmil",
@@ -48928,7 +49135,7 @@
       "currentStock": 45,
       "dailyRate": 0.2,
       "monthlyRate": 5,
-      "daysLeft": 288,
+      "daysLeft": 289,
       "reorderQty": 7,
       "periods": {
         "7": {
@@ -49135,7 +49342,7 @@
       "currentStock": 45,
       "dailyRate": 0.1,
       "monthlyRate": 4,
-      "daysLeft": 303,
+      "daysLeft": 304,
       "reorderQty": 7,
       "periods": {
         "7": {
@@ -49241,7 +49448,7 @@
       "currentStock": 265,
       "dailyRate": 0.1,
       "monthlyRate": 4,
-      "daysLeft": 1782,
+      "daysLeft": 1789,
       "reorderQty": 7,
       "periods": {
         "7": {
@@ -49347,7 +49554,7 @@
       "currentStock": 30,
       "dailyRate": 0.1,
       "monthlyRate": 4,
-      "daysLeft": 202,
+      "daysLeft": 203,
       "reorderQty": 7,
       "periods": {
         "7": {
@@ -49448,7 +49655,7 @@
       "currentStock": 28,
       "dailyRate": 0.1,
       "monthlyRate": 4,
-      "daysLeft": 188,
+      "daysLeft": 189,
       "reorderQty": 7,
       "periods": {
         "7": {
@@ -49646,112 +49853,6 @@
       }
     },
     {
-      "name": "Back Cushion CR (OTH027)",
-      "cat": "Other",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 0,
-      "totalOut": 39,
-      "currentStock": -39,
-      "dailyRate": 0.1,
-      "monthlyRate": 4,
-      "daysLeft": -269,
-      "reorderQty": 7,
-      "periods": {
-        "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "30": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "90": {
-          "totalOut": 19,
-          "dailyRate": 0.2,
-          "monthlyRate": 6,
-          "daysLeft": -185,
-          "reorderQty": 10
-        }
-      },
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        3,
-        10,
-        0,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
-        0,
-        0,
-        5,
-        10,
-        0,
-        0,
-        0,
-        0,
-        0,
-        4,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        4,
-        2,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        6,
-        3,
-        0,
-        0,
-        0,
-        0,
-        15,
-        0,
-        5,
-        15,
-        4,
-        0
-      ],
-      "yoy": {
-        "month": "2026-11",
-        "cur": 4,
-        "prev": 0
-      }
-    },
-    {
       "name": "Air Flow 910 (AF023)",
       "cat": "Air Flow",
       "loc": "Jhilmil",
@@ -49853,107 +49954,6 @@
       ]
     },
     {
-      "name": "Silencer Show 6070 Hks (SS011)",
-      "cat": "Silencer Show",
-      "loc": "Jhilmil",
-      "unit": "Pcs",
-      "totalIn": 36,
-      "totalOut": 38,
-      "currentStock": -2,
-      "dailyRate": 0.1,
-      "monthlyRate": 4,
-      "daysLeft": -14,
-      "reorderQty": 6,
-      "periods": {
-        "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "30": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "90": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        }
-      },
-      "trend": [
-        0,
-        4,
-        5,
-        0,
-        0,
-        5,
-        4,
-        0,
-        0,
-        0,
-        0,
-        10,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
-        0,
-        0,
-        0,
-        0,
-        5,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        10,
-        5,
-        0,
-        0,
-        0,
-        8,
-        2,
-        0,
-        9,
-        6,
-        12,
-        8,
-        9,
-        9,
-        10,
-        0,
-        5,
-        5,
-        0,
-        0,
-        0
-      ]
-    },
-    {
       "name": "Solar Earth Rocket Robot (SOL026)",
       "cat": "Solar Perfume",
       "loc": "Jhilmil",
@@ -49963,7 +49963,7 @@
       "currentStock": 109,
       "dailyRate": 0.1,
       "monthlyRate": 4,
-      "daysLeft": 772,
+      "daysLeft": 774,
       "reorderQty": 6,
       "periods": {
         "7": {
@@ -50055,6 +50055,107 @@
       ]
     },
     {
+      "name": "Silencer Show 6070 Hks (SS011)",
+      "cat": "Silencer Show",
+      "loc": "Jhilmil",
+      "unit": "Pcs",
+      "totalIn": 36,
+      "totalOut": 36,
+      "currentStock": 0,
+      "dailyRate": 0.1,
+      "monthlyRate": 4,
+      "daysLeft": 0,
+      "reorderQty": 6,
+      "periods": {
+        "7": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        },
+        "30": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        },
+        "90": {
+          "totalOut": 0,
+          "dailyRate": 0,
+          "monthlyRate": 0,
+          "daysLeft": 9999,
+          "reorderQty": 0
+        }
+      },
+      "trend": [
+        0,
+        4,
+        5,
+        0,
+        0,
+        5,
+        4,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "monthlyOut": [
+        0,
+        10,
+        5,
+        0,
+        0,
+        0,
+        8,
+        2,
+        0,
+        9,
+        6,
+        12,
+        8,
+        9,
+        9,
+        10,
+        0,
+        5,
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    {
       "name": "Air Flow 003 (AF028)",
       "cat": "Air Flow",
       "loc": "Jhilmil",
@@ -50064,7 +50165,7 @@
       "currentStock": 112,
       "dailyRate": 0.1,
       "monthlyRate": 4,
-      "daysLeft": 861,
+      "daysLeft": 864,
       "reorderQty": 6,
       "periods": {
         "7": {
@@ -50165,7 +50266,7 @@
       "currentStock": 167,
       "dailyRate": 0.1,
       "monthlyRate": 4,
-      "daysLeft": 1284,
+      "daysLeft": 1288,
       "reorderQty": 6,
       "periods": {
         "7": {
@@ -50271,7 +50372,7 @@
       "currentStock": 68,
       "dailyRate": 0.1,
       "monthlyRate": 4,
-      "daysLeft": 572,
+      "daysLeft": 574,
       "reorderQty": 5,
       "periods": {
         "7": {
@@ -50372,7 +50473,7 @@
       "currentStock": 230,
       "dailyRate": 0.1,
       "monthlyRate": 3,
-      "daysLeft": 2062,
+      "daysLeft": 2070,
       "reorderQty": 5,
       "periods": {
         "7": {
@@ -50473,7 +50574,7 @@
       "currentStock": 310,
       "dailyRate": 0.1,
       "monthlyRate": 3,
-      "daysLeft": 2780,
+      "daysLeft": 2790,
       "reorderQty": 5,
       "periods": {
         "7": {
@@ -50579,7 +50680,7 @@
       "currentStock": 314,
       "dailyRate": 0.1,
       "monthlyRate": 3,
-      "daysLeft": 2816,
+      "daysLeft": 2826,
       "reorderQty": 5,
       "periods": {
         "7": {
@@ -50781,7 +50882,7 @@
       "currentStock": 75,
       "dailyRate": 0.1,
       "monthlyRate": 3,
-      "daysLeft": 673,
+      "daysLeft": 675,
       "reorderQty": 5,
       "periods": {
         "7": {
@@ -50882,7 +50983,7 @@
       "currentStock": 178,
       "dailyRate": 0.1,
       "monthlyRate": 3,
-      "daysLeft": 1710,
+      "daysLeft": 1716,
       "reorderQty": 5,
       "periods": {
         "7": {
@@ -50983,7 +51084,7 @@
       "currentStock": 418,
       "dailyRate": 0.1,
       "monthlyRate": 3,
-      "daysLeft": 4165,
+      "daysLeft": 4180,
       "reorderQty": 5,
       "periods": {
         "7": {
@@ -51084,7 +51185,7 @@
       "currentStock": -20,
       "dailyRate": 0.1,
       "monthlyRate": 3,
-      "daysLeft": -199,
+      "daysLeft": -200,
       "reorderQty": 5,
       "periods": {
         "7": {
@@ -51286,7 +51387,7 @@
       "currentStock": 89,
       "dailyRate": 0.1,
       "monthlyRate": 3,
-      "daysLeft": 958,
+      "daysLeft": 961,
       "reorderQty": 4,
       "periods": {
         "7": {
@@ -51392,7 +51493,7 @@
       "currentStock": 120,
       "dailyRate": 0.1,
       "monthlyRate": 3,
-      "daysLeft": 1291,
+      "daysLeft": 1296,
       "reorderQty": 4,
       "periods": {
         "7": {
@@ -51806,7 +51907,7 @@
       "currentStock": 120,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 1537,
+      "daysLeft": 1543,
       "reorderQty": 4,
       "periods": {
         "7": {
@@ -51907,7 +52008,7 @@
       "currentStock": 174,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 2229,
+      "daysLeft": 2237,
       "reorderQty": 4,
       "periods": {
         "7": {
@@ -52114,7 +52215,7 @@
       "currentStock": 160,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 2152,
+      "daysLeft": 2160,
       "reorderQty": 3,
       "periods": {
         "7": {
@@ -52432,7 +52533,7 @@
       "currentStock": 300,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 4035,
+      "daysLeft": 4050,
       "reorderQty": 3,
       "periods": {
         "7": {
@@ -52533,7 +52634,7 @@
       "currentStock": 60,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 807,
+      "daysLeft": 810,
       "reorderQty": 3,
       "periods": {
         "7": {
@@ -52634,7 +52735,7 @@
       "currentStock": 60,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 807,
+      "daysLeft": 810,
       "reorderQty": 3,
       "periods": {
         "7": {
@@ -53038,7 +53139,7 @@
       "currentStock": 34,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 457,
+      "daysLeft": 459,
       "reorderQty": 3,
       "periods": {
         "7": {
@@ -53130,107 +53231,6 @@
       ]
     },
     {
-      "name": "Door Guard 3R 2108 (DG003)",
-      "cat": "Door Guard",
-      "loc": "Jhilmil",
-      "unit": "Set",
-      "totalIn": 419,
-      "totalOut": 19,
-      "currentStock": 400,
-      "dailyRate": 0.1,
-      "monthlyRate": 2,
-      "daysLeft": 5663,
-      "reorderQty": 3,
-      "periods": {
-        "7": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "30": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        },
-        "90": {
-          "totalOut": 0,
-          "dailyRate": 0,
-          "monthlyRate": 0,
-          "daysLeft": 9999,
-          "reorderQty": 0
-        }
-      },
-      "trend": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        19,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
-      ],
-      "monthlyOut": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        100,
-        0,
-        100,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        19,
-        0,
-        0,
-        0
-      ]
-    },
-    {
       "name": "Solar Perfume Crown (SOL001)",
       "cat": "Solar Perfume",
       "loc": "Jhilmil",
@@ -53240,7 +53240,7 @@
       "currentStock": 112,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 1674,
+      "daysLeft": 1680,
       "reorderQty": 3,
       "periods": {
         "7": {
@@ -53745,7 +53745,7 @@
       "currentStock": 22,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 370,
+      "daysLeft": 371,
       "reorderQty": 3,
       "periods": {
         "7": {
@@ -53846,7 +53846,7 @@
       "currentStock": 765,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 13719,
+      "daysLeft": 13770,
       "reorderQty": 3,
       "periods": {
         "7": {
@@ -54058,7 +54058,7 @@
       "currentStock": 204,
       "dailyRate": 0.1,
       "monthlyRate": 2,
-      "daysLeft": 3658,
+      "daysLeft": 3672,
       "reorderQty": 3,
       "periods": {
         "7": {
@@ -54361,7 +54361,7 @@
       "currentStock": 343,
       "dailyRate": 0,
       "monthlyRate": 1,
-      "daysLeft": 7689,
+      "daysLeft": 7718,
       "reorderQty": 2,
       "periods": {
         "7": {
@@ -54770,7 +54770,7 @@
       "currentStock": 154,
       "dailyRate": 0,
       "monthlyRate": 1,
-      "daysLeft": 4143,
+      "daysLeft": 4158,
       "reorderQty": 2,
       "periods": {
         "7": {
@@ -54871,7 +54871,7 @@
       "currentStock": 110,
       "dailyRate": 0,
       "monthlyRate": 1,
-      "daysLeft": 2959,
+      "daysLeft": 2970,
       "reorderQty": 2,
       "periods": {
         "7": {
@@ -55184,7 +55184,7 @@
       "currentStock": 241,
       "dailyRate": 0,
       "monthlyRate": 1,
-      "daysLeft": 6483,
+      "daysLeft": 6507,
       "reorderQty": 2,
       "periods": {
         "7": {
@@ -55285,7 +55285,7 @@
       "currentStock": 46,
       "dailyRate": 0,
       "monthlyRate": 1,
-      "daysLeft": 1237,
+      "daysLeft": 1242,
       "reorderQty": 2,
       "periods": {
         "7": {
@@ -56098,7 +56098,7 @@
       "currentStock": 66,
       "dailyRate": 0,
       "monthlyRate": 1,
-      "daysLeft": 2959,
+      "daysLeft": 2970,
       "reorderQty": 1,
       "periods": {
         "7": {
@@ -56300,7 +56300,7 @@
       "currentStock": 322,
       "dailyRate": 0,
       "monthlyRate": 1,
-      "daysLeft": 17324,
+      "daysLeft": 17388,
       "reorderQty": 1,
       "periods": {
         "7": {
@@ -59556,11 +59556,11 @@
   "categories": [
     {
       "name": "Chamois Cloth",
-      "totalOut": 128204
+      "totalOut": 128304
     },
     {
       "name": "Other",
-      "totalOut": 88009
+      "totalOut": 88089
     },
     {
       "name": "Paint",
@@ -59568,11 +59568,11 @@
     },
     {
       "name": "Door Guard",
-      "totalOut": 84951
+      "totalOut": 85051
     },
     {
       "name": "Blind Spot Mirror",
-      "totalOut": 80838
+      "totalOut": 80938
     },
     {
       "name": "Gear Knob",
@@ -59580,15 +59580,15 @@
     },
     {
       "name": "Solar Perfume",
-      "totalOut": 31754
+      "totalOut": 32054
     },
     {
       "name": "Steering Knob",
-      "totalOut": 29079
+      "totalOut": 29199
     },
     {
       "name": "Car Polish",
-      "totalOut": 24197
+      "totalOut": 24293
     },
     {
       "name": "Dashboard Mat",
@@ -59596,7 +59596,7 @@
     },
     {
       "name": "Perfume",
-      "totalOut": 14896
+      "totalOut": 14920
     },
     {
       "name": "Tape",
@@ -59604,11 +59604,11 @@
     },
     {
       "name": "Air Flow",
-      "totalOut": 13472
+      "totalOut": 13622
     },
     {
       "name": "Duster And Brush",
-      "totalOut": 12748
+      "totalOut": 12848
     },
     {
       "name": "Beading",
@@ -59616,19 +59616,19 @@
     },
     {
       "name": "Microfiber Cloth",
-      "totalOut": 11892
+      "totalOut": 11792
     },
     {
       "name": "Show Antenna",
-      "totalOut": 11550
+      "totalOut": 11750
+    },
+    {
+      "name": "Gloves",
+      "totalOut": 10692
     },
     {
       "name": "Wiper Show",
       "totalOut": 10500
-    },
-    {
-      "name": "Gloves",
-      "totalOut": 10342
     },
     {
       "name": "Steering Cover",
@@ -59688,7 +59688,7 @@
     },
     {
       "name": "Silencer Show",
-      "totalOut": 1450
+      "totalOut": 1448
     },
     {
       "name": "Light",
@@ -59696,7 +59696,7 @@
     },
     {
       "name": "Steering Wheel",
-      "totalOut": 941
+      "totalOut": 981
     },
     {
       "name": "Mobile Stand",
